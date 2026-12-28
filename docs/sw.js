@@ -1,1 +1,7 @@
-const CACHE='linguagrow-285ab04fb30f';const ROOT=new URL("./",self.registration.scope).pathname;const ASSETS=["./","./assets/index-CrWz9XMJ.js","./assets/index-DZHCDDJs.css","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest","./packs/starter-v1.json"].map(p=>new URL(p,self.registration.scope).pathname);self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('linguagrow-')&&x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==self.location.origin||!u.pathname.startsWith(ROOT))return;if(e.request.mode==='navigate'){e.respondWith(fetch(e.request).catch(()=>caches.match(ROOT)));return}if(ASSETS.includes(u.pathname))e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)))})
+// Retire only this application's legacy GitHub Pages caches, not its localStorage.
+self.addEventListener('install',event=>event.waitUntil(self.skipWaiting()));
+self.addEventListener('activate',event=>event.waitUntil((async()=>{
+ for(const key of await caches.keys())if(key.startsWith('linguagrow-'))await caches.delete(key);
+ await self.clients.claim();
+ await self.registration.unregister();
+})()));

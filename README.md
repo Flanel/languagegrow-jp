@@ -2,11 +2,11 @@
 
 **Website produksi:** https://languagegrow-jp.vercel.app/
 
-GitHub Pages lama (https://flanel.github.io/languagegrow-jp/) tetap tersedia sementara untuk pemulihan progres lokal; kedua alamat memiliki penyimpanan browser terpisah. Ekspor JSON dari alamat lama sebelum berganti alamat, lalu pulihkan di website produksi sebelum login. Jangan belajar bergantian di dua alamat tanpa akun sinkronisasi.
+GitHub Pages lama (https://flanel.github.io/languagegrow-jp/) menjadi halaman pemindahan/pemulihan progres lokal; kedua alamat memiliki penyimpanan browser terpisah. Ekspor JSON dari alamat lama sebelum berganti alamat, lalu pulihkan di website produksi sebelum login. Jangan belajar bergantian di dua alamat tanpa akun sinkronisasi.
 
 ## Mulai belajar
 1. Buka website dari Chrome di HP atau laptop. Gunakan **Mulai belajar** untuk belajar tanpa akun.
-2. Untuk sinkronisasi, gunakan **Pengaturan → Sinkronisasi antarperangkat → Hubungkan akun** dengan akun pelajar Supabase yang sama. Project URL dan publishable key sudah dikonfigurasi.
+2. Untuk sinkronisasi, gunakan **Pengaturan → Sinkronisasi antarperangkat → Hubungkan akun** dengan akun pelajar Supabase yang sama. Saat pindah perangkat gunakan **Muat progres terbaru** atau refresh website. Project URL dan publishable key sudah dikonfigurasi.
 3. Pada Android pilih Install app / Tambahkan ke layar utama dari menu browser; di iOS gunakan Safari → Share → Add to Home Screen. Sambungkan internet minimal sekali untuk cache.
 4. Materi lokal dapat digunakan offline setelah cache berhasil. Offline cloud sync dan merge otomatis belum didukung; simpan ekspor JSON jika perlu.
 
@@ -24,7 +24,7 @@ npm test
 npm run dev
 npm run build
 ```
-Push source ke `main`; Vercel menjalankan `npm test && npm run build` dan menyajikan `dist/client` berdasarkan `vercel.json`. Folder `docs/` merupakan build Pages lama dan bukan target produksi.
+Push source ke `main`; Vercel menjalankan `npm test && npm run build` dan menyajikan `dist/client` berdasarkan `vercel.json`. Folder `docs/` merupakan halaman pemindahan alamat dan build pemulihan lama, bukan target produksi.
 Migration sudah diterapkan ke proyek Supabase yang dikonfigurasi. Lihat [setup](supabase/SETUP.md) untuk pengelolaan akun/recovery dan [QA](QA_REPORT.md).
 
 ## Biaya dan batasan

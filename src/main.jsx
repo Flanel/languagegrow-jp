@@ -1,7 +1,7 @@
 import React,{useEffect,useMemo,useRef,useState} from 'react'
 import {createRoot} from 'react-dom/client'
 import pack from '../public/packs/starter-v1.json'
-import {createEmptyState,flattenItems,getItem,buildPlan,processStep,summarize,dueCards,gradeAnswer,ALGORITHM_VERSION} from './domain.js'
+import {createEmptyState,hasLocalProgress,flattenItems,getItem,buildPlan,processStep,summarize,dueCards,gradeAnswer,ALGORITHM_VERSION} from './domain.js'
 import * as sync from './sync.js'
 import './style.css'
 
@@ -67,8 +67,40 @@ function App(){
  async function restoreLocal(e){const f=e.target.files?.[0];if(!f||mode!=='local')return;try{if(f.size>1500000)throw Error('Berkas terlalu besar.');const x=JSON.parse(await f.text());const v=x.state;if(x.format!=='linguagrow-progress-v1'||!v?.profile||!v.cards||!Array.isArray(v.attempts)||!Array.isArray(v.reviews)||!Number.isInteger(v.revision)||!['dark','light'].includes(v.profile.theme)||!Object.values(v.cards).every(c=>c?.cardKey&&getItem(pack,c.itemId)&&Number.isFinite(Date.parse(c.dueAt)))||v.session?.steps?.some(st=>!getItem(pack,st.itemId)))throw Error('Format atau versi materi tidak cocok.');if(!window.confirm('Pulihkan cadangan ini dan ganti progres lokal? Ekspor progres saat ini terlebih dahulu bila perlu.'))return;if(!write(LOCAL,v))throw Error('Penyimpanan penuh.');setState(v);setSettings(false);openTab('today');notify('Cadangan lokal berhasil dipulihkan.')}catch(err){notify('Pemulihan gagal: '+err.message)}finally{e.target.value=''}}
  function showSettings(){setConfig(sync.getConfig());setPrefs({...state.profile});setSettings(true)}
  async function saveSettings(){if(await commit({...state,profile:{...state.profile,...prefs}})){setSettings(false);notify('Preferensi tersimpan.')}}
- async function connect(e){e.preventDefault();if(lock.current)return;setBusy(true);try{sync.configure(config.url,config.key);const ss=await sync.signIn(email.trim(),password);setPassword('');setMail(ss.user.email||'');const data=await sync.fetchState();if(!data?.ok)throw Error(data?.error||'Database belum siap. Jalankan migration SQL.');const existing=read(PENDING,null);if(existing&&existing.owner===ss.user.id){setState(data.state||createEmptyState());setMode('cloud');setPending(existing);setSettings(false);notify('Ada progres tertunda. Pilih Coba lagi.');return}if(!data.state&&state.attempts?.length&&window.confirm('Progres cloud masih kosong. Pindahkan progres perangkat ini ke cloud?')){const p={state:{...state,revision:0},expectedRevision:0,requestId:newId(),owner:ss.user.id};const out=await sync.commitState(p);if(!out?.ok)throw Error(out?.error||'Gagal mengimpor');applyCloud(out)}else applyCloud(data);setSettings(false);notify('Sinkronisasi aktif.')}catch(e){notify('Supabase: '+e.message)}finally{setBusy(false)}}
- async function disconnect(){if(pending){notify('Selesaikan penyimpanan tertunda sebelum keluar.');return}await sync.signOut();setMail('');setMode('local');setState(read(LOCAL,createEmptyState()));setSettings(false);notify('Mode perangkat. Progres cloud tetap aman.')}
+ async function connect(e){
+  e.preventDefault();if(lock.current||busy)return;lock.current=true;setBusy(true)
+  try{
+   sync.configure(config.url,config.key)
+   const ss=await sync.signIn(email.trim(),password);setPassword('');setMail(ss.user.email||'')
+   const data=await sync.fetchState();if(!data?.ok)throw Error(data?.error||'Database belum siap.')
+   const existing=read(PENDING,null),local=read(LOCAL,createEmptyState())
+   if(existing&&existing.owner===ss.user.id){setState(data.state||createEmptyState());setMode('cloud');setPending(existing);setSettings(false);openTab('today');notify('Ada progres tertunda. Pilih Coba lagi.');return}
+   if(!data.state&&hasLocalProgress(local)&&window.confirm('Progres cloud masih kosong. Pindahkan progres perangkat ini ke cloud?')){
+    const p={state:{...local,revision:0},expectedRevision:0,requestId:newId(),owner:ss.user.id}
+    if(!write(PENDING,p))throw Error('Penyimpanan browser penuh. Ekspor progres terlebih dahulu.')
+    setState(createEmptyState());setMode('cloud');setPending(p);setSettings(false);openTab('today')
+    try{const out=await sync.commitState(p);if(out?.ok){applyCloud(out);notify('Progres perangkat dipindahkan ke cloud.')}
+      else if(['REVISION_CONFLICT','REQUEST_ID_CONFLICT'].includes(out?.error)){applyCloud(out);notify('Cloud sudah berisi progres terbaru. Progres lokal tetap tersimpan.')}
+      else throw Error(out?.error||'Gagal mengimpor')
+    }catch{notify('Impor tertunda. Pilih Coba lagi; progres lokal masih aman.')}
+    return
+   }
+   applyCloud(data);setSettings(false);openTab('today')
+   notify(data.state&&hasLocalProgress(local)?'Sinkron aktif. Progres perangkat sebelumnya tetap tersimpan terpisah.':'Sinkronisasi aktif.')
+  }catch(e){notify('Supabase: '+e.message)}finally{lock.current=false;setBusy(false)}
+ }
+ async function refreshCloud(){
+  if(lock.current||busy||mode!=='cloud'||pending)return
+  lock.current=true;setBusy(true)
+  try{const data=await sync.fetchState();if(!data?.ok)throw Error(data?.error||'Gagal memuat cloud.');applyCloud(data);setSettings(false);openTab('today');notify('Progres cloud terbaru dimuat.')}
+  catch(e){notify('Gagal memuat cloud: '+e.message)}finally{lock.current=false;setBusy(false)}
+ }
+ async function disconnect(){
+  if(pending){notify('Selesaikan penyimpanan tertunda sebelum keluar.');return}
+  if(lock.current||busy)return;lock.current=true;setBusy(true)
+  try{await sync.signOut();setMail('');setMode('local');setState(read(LOCAL,createEmptyState()));setSettings(false);openTab('today');notify('Mode perangkat. Progres cloud tetap aman.')}
+  catch(e){notify('Gagal keluar: '+e.message)}finally{lock.current=false;setBusy(false)}
+ }
  const due=dueCards(state,new Date())
  const day=new Date().toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long'})
  const pageTitle=({today:'Hari ini',learn:'Materi',review:'Review',progress:'Progres'})[tab]
@@ -102,7 +134,7 @@ function App(){
  </div>}
  <footer className="main-footer">LinguaGrow JP <span>·</span> Belajar mandiri <span>·</span> Tanpa AI berbayar</footer></main>
  <nav className="bottom-nav" aria-label="Navigasi mobile">{tabs.map(([id,label])=><button key={id} className={tab===id&&!active?'active':''} onClick={()=>openTab(id)}><Icon name={id}/><span>{label}</span></button>)}</nav>
- {settings&&<div className="modal-bg" onClick={e=>{if(e.target===e.currentTarget)setSettings(false)}}><section className="settings-modal" role="dialog" aria-modal="true" aria-label="Pengaturan"><div className="section-head"><h2>Pengaturan</h2><button className="icon-btn" aria-label="Tutup" onClick={()=>setSettings(false)}><Icon name="close"/></button></div><div className="setting-group"><h3>Preferensi belajar</h3><label>Durasi<select value={prefs?.minutes||25} onChange={e=>setPrefs({...prefs,minutes:+e.target.value})}>{[5,10,15,25].map(v=><option key={v} value={v}>{v} menit</option>)}</select></label><label>Item baru per sesi<select value={prefs?.newCap||5} onChange={e=>setPrefs({...prefs,newCap:+e.target.value})}>{[1,2,3,4,5].map(v=><option key={v}>{v}</option>)}</select></label><label>Tema<select value={prefs?.theme||'dark'} onChange={e=>setPrefs({...prefs,theme:e.target.value})}><option value="dark">Warm dark</option><option value="light">Paper light</option></select></label><button className="primary" onClick={saveSettings} disabled={busy}>Simpan preferensi</button></div><div className="setting-group"><h3>Sinkronisasi antarperangkat</h3>{mode==='cloud'?<><p className="status-text">Terhubung: {mail}</p><button className="secondary" disabled={busy} onClick={disconnect}>Keluar dari akun</button></>:<><p>Masuk dengan akun belajar yang sama di HP dan laptop.</p><form onSubmit={connect}><details><summary>Konfigurasi database (opsional, sudah diisi)</summary><label>Project URL<input value={config.url||''} required placeholder="https://project.supabase.co" onChange={e=>setConfig({...config,url:e.target.value})}/></label><label>Publishable / anon key<input value={config.key||''} required placeholder="sb_publishable_..." onChange={e=>setConfig({...config,key:e.target.value})}/></label></details><label>Email akun<input type="email" required value={email} onChange={e=>setEmail(e.target.value)} autoComplete="username"/></label><label>Kata sandi<input type="password" required value={password} onChange={e=>setPassword(e.target.value)} autoComplete="current-password"/></label><button className="primary" disabled={busy} type="submit">Hubungkan akun</button></form></>}</div><div className="setting-group"><h3>Data belajar</h3><button className="secondary" onClick={()=>exportJSON(state)}><Icon name="download"/> Ekspor progres JSON</button><p>Cadangan tidak memuat kredensial. Jangan bagikan file progres pribadi.</p>{mode==='local'&&<label>Selamatkan progres dari cadangan JSON<input type="file" accept="application/json,.json" onChange={restoreLocal}/></label>}</div></section></div>}
+ {settings&&<div className="modal-bg" onClick={e=>{if(e.target===e.currentTarget)setSettings(false)}}><section className="settings-modal" role="dialog" aria-modal="true" aria-label="Pengaturan"><div className="section-head"><h2>Pengaturan</h2><button className="icon-btn" aria-label="Tutup" onClick={()=>setSettings(false)}><Icon name="close"/></button></div><div className="setting-group"><h3>Preferensi belajar</h3><label>Durasi<select value={prefs?.minutes||25} onChange={e=>setPrefs({...prefs,minutes:+e.target.value})}>{[5,10,15,25].map(v=><option key={v} value={v}>{v} menit</option>)}</select></label><label>Item baru per sesi<select value={prefs?.newCap||5} onChange={e=>setPrefs({...prefs,newCap:+e.target.value})}>{[1,2,3,4,5].map(v=><option key={v}>{v}</option>)}</select></label><label>Tema<select value={prefs?.theme||'dark'} onChange={e=>setPrefs({...prefs,theme:e.target.value})}><option value="dark">Warm dark</option><option value="light">Paper light</option></select></label><button className="primary" onClick={saveSettings} disabled={busy}>Simpan preferensi</button></div><div className="setting-group"><h3>Sinkronisasi antarperangkat</h3>{mode==='cloud'?<><p className="status-text">Terhubung: {mail}</p><button className="secondary" disabled={busy||!!pending} onClick={refreshCloud}>Muat progres terbaru</button><button className="secondary" disabled={busy} onClick={disconnect}>Keluar dari akun</button></>:<><p>Masuk dengan akun belajar yang sama di HP dan laptop.</p><form onSubmit={connect}><details><summary>Konfigurasi database (opsional, sudah diisi)</summary><label>Project URL<input value={config.url||''} required placeholder="https://project.supabase.co" onChange={e=>setConfig({...config,url:e.target.value})}/></label><label>Publishable / anon key<input value={config.key||''} required placeholder="sb_publishable_..." onChange={e=>setConfig({...config,key:e.target.value})}/></label></details><label>Email akun<input type="email" required value={email} onChange={e=>setEmail(e.target.value)} autoComplete="username"/></label><label>Kata sandi<input type="password" required value={password} onChange={e=>setPassword(e.target.value)} autoComplete="current-password"/></label><button className="primary" disabled={busy} type="submit">Hubungkan akun</button></form></>}</div><div className="setting-group"><h3>Data belajar</h3><button className="secondary" onClick={()=>exportJSON(state)}><Icon name="download"/> Ekspor progres JSON</button><p>Cadangan tidak memuat kredensial. Jangan bagikan file progres pribadi.</p>{mode==='local'&&<label>Selamatkan progres dari cadangan JSON<input type="file" accept="application/json,.json" onChange={restoreLocal}/></label>}</div></section></div>}
  </div>
 }
 createRoot(document.getElementById('root')).render(<App/>)

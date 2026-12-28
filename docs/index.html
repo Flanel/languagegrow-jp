@@ -1,17 +1,13 @@
 <!doctype html>
 <html lang="id">
-<head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
-  <meta name="theme-color" content="#20231f"/>
-  <meta name="description" content="Jurnal belajar bahasa Jepang pribadi. Belajar sedikit, ingat lebih lama."/>
-  <link rel="manifest" href="./manifest.webmanifest"/>
-  <link rel="icon" type="image/svg+xml" href="./icon.svg"/>
-  <title>LinguaGrow JP — Jurnal belajar Jepang</title>
-  <script type="module" crossorigin src="./assets/index-CrWz9XMJ.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DZHCDDJs.css">
-</head>
-<body>
-  <div id="root"></div>
-</body>
-</html>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#20231f"><title>LinguaGrow JP — Pindah alamat</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#20231f;color:#eee8dd;font:16px/1.55 system-ui,sans-serif;padding:24px;box-sizing:border-box}main{width:min(100%,460px);background:#2b3029;border:1px solid #474e42;border-radius:24px;box-sizing:border-box;padding:28px}h1{font-size:clamp(25px,5vw,34px);line-height:1.15;margin:12px 0}p{color:#c7cbbf}a,button{display:block;text-align:center;box-sizing:border-box;width:100%;padding:13px;margin:12px 0;border-radius:12px;border:1px solid #80977c;background:#a4b996;font:600 16px system-ui;color:#182218;text-decoration:none;cursor:pointer}.secondary{background:transparent;color:#efe8d9;border-color:#525b4e}small{color:#aeb5a8}.glyph{color:#c1cead;font-size:32px}button:disabled{opacity:.55;cursor:default}</style></head>
+<body><main><span class="glyph" lang="ja">あ</span><h1>LinguaGrow pindah alamat.</h1><p>Selanjutnya gunakan website produksi baru di Vercel untuk belajar di HP dan laptop.</p><section id="backup"><p id="status">Memeriksa progres lokal…</p><button id="export" class="secondary" disabled>Ekspor progres lokal</button><small>Jika ada progres dari alamat lama, unduh JSON ini dahulu. Di website baru, buka Pengaturan → Selamatkan progres dari cadangan JSON sebelum login.</small></section><a href="https://languagegrow-jp.vercel.app/">Buka LinguaGrow JP</a><a href="./recovery.html" class="secondary">Buka versi lama untuk pemulihan</a><small>Data lokal tidak dihapus. Website baru memakai penyimpanan browser yang terpisah.</small></main>
+<script>
+let state=null;
+try{state=JSON.parse(localStorage.getItem('linguagrow.local.v1')||'null')}catch{}
+const status=document.getElementById('status'),button=document.getElementById('export');
+if(state?.profile){status.textContent='Cadangan lokal tersedia: '+Object.keys(state.cards||{}).length+' kartu, '+(state.completedSessions||0)+' sesi selesai.';button.disabled=false;}else{status.textContent='Belum ada progres lokal di alamat ini.'}
+button.addEventListener('click',()=>{if(!state?.profile)return;const a=document.createElement('a');const u=URL.createObjectURL(new Blob([JSON.stringify({format:'linguagrow-progress-v1',exportedAt:new Date().toISOString(),state},null,2)],{type:'application/json'}));a.href=u;a.download='LinguaGrow-progress-'+new Date().toISOString().slice(0,10)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)});
+if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script></body></html>

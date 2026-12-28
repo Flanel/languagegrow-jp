@@ -12,3 +12,12 @@
 - Supabase Free verified, both migrations applied; five tables have RLS, no anonymous read, no direct authenticated mutation. Security Advisor: 0 findings after private RPC wrappers.
 - GitHub Pages deployment build uses path-relative assets, manifest and service worker scope; unit tests 10/10. Automated Chromium unavailable, so hosted and offline browser acceptance still required.
 - No billing upgrade or paid service activated.
+
+## Production Vercel verification — 28 Dec 2026
+- Vercel Hobby (personal, no paid add-on) and Supabase Free verified. GitHub Vercel automatic deploy from main.
+- Initial Vercel deploy READY but public URL returned 404. Fixed outputDirectory=dist/client, Node 24, npm ci, test-gated build in project and vercel.json. Production domain subsequently rendered.
+- Live browser (desktop): opened Today → started 15-step session → recognition with hint → reload/restored exact step/hint → correct feedback classified assisted → kana keyboard → correct recall → intentionally answered remaining questions as unknown to test incorrect feedback → 15/15 steps completed, 10 answers, 2 correct, 5 items, 1 session. Review showed scheduled cards and repeated-error focus; Progress showed per-unit counts. No app-origin console errors observed; browser-extension logs unrelated. Runtime logs returned no errors/fatal entries for the scoped deployment (static site; no server function expected).
+- 14/14 Node automated tests pass, including 2 generated-worker tests (root and legacy subpath, simulated offline cache and external/POST bypass), public-key validation and checkpoint-only import. Actual device installation and physical offline mode not tested. Local Chromium binary unavailable.
+- Hosted database: Security Advisor and Health Advisor zero findings. Under simulated authenticated role, get RPC returned empty state/revision 0 and invalid commit was safely rejected. Actual login, canonical cloud write and multi-device round-trip blocked until a learner Auth account exists.
+- Hardened sync import: persist request before import, retry on failure; retain local data, protect against revision conflict; manual refresh on device switch; sign-out errors visible. Requires live authenticated acceptance.
+- Legacy GitHub Pages home is a migration bridge with local JSON export; legacy recovery remains accessible. No learner data is deleted; origin storage remains separate. Vercel domain is the sole production URL.

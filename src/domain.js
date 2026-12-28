@@ -22,6 +22,12 @@ export function createEmptyState(profile = {}) {
   };
 }
 
+// A saved checkpoint or preferences are enough to warrant initial import.
+export function hasLocalProgress(s) {
+  return Boolean(s && (s.revision > 0 || s.session || s.attempts?.length ||
+    s.reviews?.length || Object.keys(s.cards||{}).length || s.completedSessions))
+}
+
 function toDate(value) {
   const date = value instanceof Date ? new Date(value.getTime()) : new Date(value ?? Date.now());
   if (!Number.isFinite(date.getTime())) throw new Error("Waktu tidak valid.");
