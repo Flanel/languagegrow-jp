@@ -1,0 +1,23 @@
+{
+  "name": "linguagrow-jp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build:client": "vite build",
+    "build": "vite build && node scripts/finalize-build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "build:pages": "npm run build && node scripts/prepare-pages.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.121.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "ts-fsrs": "5.4.2"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "vite": "8.4.6"
+  }
+}

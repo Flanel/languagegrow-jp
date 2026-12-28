@@ -1,0 +1,2509 @@
+{
+  "id": "starter",
+  "version": 1,
+  "title": "Fondasi Japanese — Kana, kosakata, dan situasi harian",
+  "source": "original-authored",
+  "license": "Original learning content; no third-party textbook or exam copied.",
+  "units": [
+    {
+      "id": "u01",
+      "title": "Suara pertama & salam pagi",
+      "canDo": "Mengenali lima vokal dasar dan menyapa pada pagi hari.",
+      "description": "Mulai dari bunyi pendek a, i, u, e, o. Lihat, ucapkan, lalu coba tulis kana tanpa melihat.",
+      "items": [
+        {
+          "id": "h-a",
+          "kind": "kana",
+          "ja": "あ",
+          "reading": "あ",
+          "romaji": "a",
+          "meaning": "Bunyi a",
+          "explanation": "Vokal a, seperti a pada kata 'apa'. Baca pendek; jangan tambahkan konsonan.",
+          "exampleJa": "あさ",
+          "exampleId": "Pagi",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "a",
+            "distractors": [
+              "i",
+              "u",
+              "o"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: a."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi a.",
+            "answer": "あ",
+            "accepted": [
+              "あ"
+            ],
+            "hint": "Perhatikan bentuknya: あ."
+          },
+          "errorTag": "hiragana-a-o"
+        },
+        {
+          "id": "h-i",
+          "kind": "kana",
+          "ja": "い",
+          "reading": "い",
+          "romaji": "i",
+          "meaning": "Bunyi i",
+          "explanation": "Vokal i, seperti i pada 'ikan'.",
+          "exampleJa": "いえ",
+          "exampleId": "Rumah",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "i",
+            "distractors": [
+              "a",
+              "e",
+              "u"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: i."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi i.",
+            "answer": "い",
+            "accepted": [
+              "い"
+            ],
+            "hint": "Perhatikan bentuknya: い."
+          },
+          "errorTag": "hiragana-i-ri"
+        },
+        {
+          "id": "h-u",
+          "kind": "kana",
+          "ja": "う",
+          "reading": "う",
+          "romaji": "u",
+          "meaning": "Bunyi u",
+          "explanation": "Vokal u Jepang biasanya diucapkan tanpa membulatkan bibir berlebihan.",
+          "exampleJa": "うみ",
+          "exampleId": "Laut",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "u",
+            "distractors": [
+              "i",
+              "e",
+              "o"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: u."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi u.",
+            "answer": "う",
+            "accepted": [
+              "う"
+            ],
+            "hint": "Perhatikan bentuknya: う."
+          }
+        },
+        {
+          "id": "h-e",
+          "kind": "kana",
+          "ja": "え",
+          "reading": "え",
+          "romaji": "e",
+          "meaning": "Bunyi e",
+          "explanation": "Vokal e seperti e pada 'enak', bukan e pepet.",
+          "exampleJa": "えき",
+          "exampleId": "Stasiun",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "e",
+            "distractors": [
+              "a",
+              "i",
+              "o"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: e."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi e.",
+            "answer": "え",
+            "accepted": [
+              "え"
+            ],
+            "hint": "Perhatikan bentuknya: え."
+          }
+        },
+        {
+          "id": "h-o",
+          "kind": "kana",
+          "ja": "お",
+          "reading": "お",
+          "romaji": "o",
+          "meaning": "Bunyi o",
+          "explanation": "Vokal o seperti o pada 'toko'.",
+          "exampleJa": "おと",
+          "exampleId": "Suara",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "o",
+            "distractors": [
+              "a",
+              "u",
+              "e"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: o."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi o.",
+            "answer": "お",
+            "accepted": [
+              "お"
+            ],
+            "hint": "Perhatikan bentuknya: お."
+          },
+          "errorTag": "hiragana-a-o"
+        },
+        {
+          "id": "greeting-morning",
+          "kind": "phrase",
+          "ja": "おはよう",
+          "reading": "おはよう",
+          "romaji": "ohayou",
+          "meaning": "Selamat pagi (akrab)",
+          "explanation": "Sapaan pagi untuk teman atau orang dekat. Bentuk sopan: おはようございます。",
+          "exampleJa": "おはよう、ゆきさん。",
+          "exampleId": "Selamat pagi, Yuki.",
+          "recognition": {
+            "prompt": "Apa makna atau fungsi ungkapan ini?",
+            "answer": "Selamat pagi (akrab)",
+            "distractors": [
+              "Selamat malam",
+              "Terima kasih",
+              "Sampai jumpa"
+            ],
+            "hint": "Reading: おはよう. Ingat konteks: Selamat pagi, Yuki."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk 'selamat pagi' dalam bentuk akrab.",
+            "answer": "おはよう",
+            "accepted": [
+              "おはよう"
+            ],
+            "hint": "Reading: おはよう (ohayou)."
+          },
+          "errorTag": "greeting"
+        }
+      ]
+    },
+    {
+      "id": "u02",
+      "title": "Baris K",
+      "canDo": "Membaca か・き・く・け・こ dan satu kata sederhana.",
+      "description": "Gabungkan konsonan k dengan lima vokal. Jangan khawatir jika contoh memuat huruf yang belum dipelajari.",
+      "items": [
+        {
+          "id": "h-ka",
+          "kind": "kana",
+          "ja": "か",
+          "reading": "か",
+          "romaji": "ka",
+          "meaning": "Bunyi ka",
+          "explanation": "Bunyi ka. Ingat か juga dipakai sebagai partikel pertanyaan setelah pola tertentu.",
+          "exampleJa": "かお",
+          "exampleId": "Wajah",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "ka",
+            "distractors": [
+              "ki",
+              "ku",
+              "ko"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: ka."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi ka.",
+            "answer": "か",
+            "accepted": [
+              "か"
+            ],
+            "hint": "Perhatikan bentuknya: か."
+          }
+        },
+        {
+          "id": "h-ki",
+          "kind": "kana",
+          "ja": "き",
+          "reading": "き",
+          "romaji": "ki",
+          "meaning": "Bunyi ki",
+          "explanation": "Bunyi ki. Bentuk tulisan tangan bisa sedikit berbeda dari bentuk cetak.",
+          "exampleJa": "きく",
+          "exampleId": "Mendengar",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "ki",
+            "distractors": [
+              "ka",
+              "ke",
+              "ku"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: ki."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi ki.",
+            "answer": "き",
+            "accepted": [
+              "き"
+            ],
+            "hint": "Perhatikan bentuknya: き."
+          },
+          "errorTag": "hiragana-ki-sa"
+        },
+        {
+          "id": "h-ku",
+          "kind": "kana",
+          "ja": "く",
+          "reading": "く",
+          "romaji": "ku",
+          "meaning": "Bunyi ku",
+          "explanation": "Bunyi ku. Bentuknya seperti sudut yang membuka ke kanan.",
+          "exampleJa": "くつ",
+          "exampleId": "Sepatu",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "ku",
+            "distractors": [
+              "ki",
+              "ke",
+              "ko"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: ku."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi ku.",
+            "answer": "く",
+            "accepted": [
+              "く"
+            ],
+            "hint": "Perhatikan bentuknya: く."
+          }
+        },
+        {
+          "id": "h-ke",
+          "kind": "kana",
+          "ja": "け",
+          "reading": "け",
+          "romaji": "ke",
+          "meaning": "Bunyi ke",
+          "explanation": "Bunyi ke, dengan e yang jelas.",
+          "exampleJa": "けさ",
+          "exampleId": "Pagi ini",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "ke",
+            "distractors": [
+              "ka",
+              "ki",
+              "ko"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: ke."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi ke.",
+            "answer": "け",
+            "accepted": [
+              "け"
+            ],
+            "hint": "Perhatikan bentuknya: け."
+          }
+        },
+        {
+          "id": "h-ko",
+          "kind": "kana",
+          "ja": "こ",
+          "reading": "こ",
+          "romaji": "ko",
+          "meaning": "Bunyi ko",
+          "explanation": "Bunyi ko. Dua garis utama, berbeda dari い.",
+          "exampleJa": "ここ",
+          "exampleId": "Di sini",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "ko",
+            "distractors": [
+              "ka",
+              "ku",
+              "ke"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: ko."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi ko.",
+            "answer": "こ",
+            "accepted": [
+              "こ"
+            ],
+            "hint": "Perhatikan bentuknya: こ."
+          }
+        },
+        {
+          "id": "vocab-koko",
+          "kind": "vocab",
+          "ja": "ここ",
+          "reading": "ここ",
+          "romaji": "koko",
+          "meaning": "Di sini",
+          "explanation": "ここ menunjukkan tempat dekat pembicara.",
+          "exampleJa": "ここは えきです。",
+          "exampleId": "Di sini adalah stasiun.",
+          "recognition": {
+            "prompt": "Apa makna atau fungsi ungkapan ini?",
+            "answer": "Di sini",
+            "distractors": [
+              "Di sana (jauh)",
+              "Besok",
+              "Siapa"
+            ],
+            "hint": "Reading: ここ. Ingat konteks: Di sini adalah stasiun."
+          },
+          "recall": {
+            "prompt": "Tulis kata hiragana yang berarti 'di sini'.",
+            "answer": "ここ",
+            "accepted": [
+              "ここ"
+            ],
+            "hint": "Reading: ここ (koko)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u03",
+      "title": "Baris S & makanan",
+      "canDo": "Membedakan さ・し・す・せ・そ dan menyebut sushi.",
+      "description": "Perhatikan し dibaca shi, bukan si dalam romaji Hepburn.",
+      "items": [
+        {
+          "id": "h-sa",
+          "kind": "kana",
+          "ja": "さ",
+          "reading": "さ",
+          "romaji": "sa",
+          "meaning": "Bunyi sa",
+          "explanation": "Bunyi sa. Tulisan tangan dapat memisahkan lengkung bawahnya.",
+          "exampleJa": "さかな",
+          "exampleId": "Ikan",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "sa",
+            "distractors": [
+              "shi",
+              "su",
+              "se"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: sa."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi sa.",
+            "answer": "さ",
+            "accepted": [
+              "さ"
+            ],
+            "hint": "Perhatikan bentuknya: さ."
+          },
+          "errorTag": "hiragana-ki-sa"
+        },
+        {
+          "id": "h-shi",
+          "kind": "kana",
+          "ja": "し",
+          "reading": "し",
+          "romaji": "shi",
+          "meaning": "Bunyi shi",
+          "explanation": "Dibaca shi, bukan si. Satu lengkung panjang yang mudah dikenali.",
+          "exampleJa": "しお",
+          "exampleId": "Garam",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "shi",
+            "distractors": [
+              "sa",
+              "su",
+              "so"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: shi."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi shi.",
+            "answer": "し",
+            "accepted": [
+              "し"
+            ],
+            "hint": "Perhatikan bentuknya: し."
+          },
+          "errorTag": "hiragana-shi-tsu"
+        },
+        {
+          "id": "h-su",
+          "kind": "kana",
+          "ja": "す",
+          "reading": "す",
+          "romaji": "su",
+          "meaning": "Bunyi su",
+          "explanation": "Bunyi su. Bentuk tulisan memiliki putaran kecil.",
+          "exampleJa": "すし",
+          "exampleId": "Sushi",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "su",
+            "distractors": [
+              "sa",
+              "shi",
+              "se"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: su."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi su.",
+            "answer": "す",
+            "accepted": [
+              "す"
+            ],
+            "hint": "Perhatikan bentuknya: す."
+          }
+        },
+        {
+          "id": "h-se",
+          "kind": "kana",
+          "ja": "せ",
+          "reading": "せ",
+          "romaji": "se",
+          "meaning": "Bunyi se",
+          "explanation": "Bunyi se, berbeda dari き.",
+          "exampleJa": "せき",
+          "exampleId": "Tempat duduk",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "se",
+            "distractors": [
+              "shi",
+              "su",
+              "so"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: se."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi se.",
+            "answer": "せ",
+            "accepted": [
+              "せ"
+            ],
+            "hint": "Perhatikan bentuknya: せ."
+          }
+        },
+        {
+          "id": "h-so",
+          "kind": "kana",
+          "ja": "そ",
+          "reading": "そ",
+          "romaji": "so",
+          "meaning": "Bunyi so",
+          "explanation": "Bunyi so. Bentuk cetak dan tulisan tangan bisa bervariasi.",
+          "exampleJa": "そと",
+          "exampleId": "Di luar",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "so",
+            "distractors": [
+              "sa",
+              "su",
+              "se"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: so."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi so.",
+            "answer": "そ",
+            "accepted": [
+              "そ"
+            ],
+            "hint": "Perhatikan bentuknya: そ."
+          }
+        },
+        {
+          "id": "vocab-sushi",
+          "kind": "vocab",
+          "ja": "すし",
+          "reading": "すし",
+          "romaji": "sushi",
+          "meaning": "Sushi",
+          "explanation": "Nama hidangan Jepang. Kata ini dapat ditulis すし atau 寿司; latihan awal menggunakan hiragana.",
+          "exampleJa": "すしが すきです。",
+          "exampleId": "Saya suka sushi.",
+          "recognition": {
+            "prompt": "Apa makna atau fungsi ungkapan ini?",
+            "answer": "Sushi",
+            "distractors": [
+              "Ikan mentah saja",
+              "Nasi putih saja",
+              "Sup"
+            ],
+            "hint": "Reading: すし. Ingat konteks: Saya suka sushi."
+          },
+          "recall": {
+            "prompt": "Tulis kata hiragana untuk sushi.",
+            "answer": "すし",
+            "accepted": [
+              "すし",
+              "寿司",
+              "鮨"
+            ],
+            "hint": "Reading: すし (sushi)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u04",
+      "title": "Baris T & waktu",
+      "canDo": "Membaca た・ち・つ・て・と, terutama ち dan つ.",
+      "description": "Dua bunyi berubah dari pola biasa: chi dan tsu. Ucapkan perlahan, lalu baca kata とけい.",
+      "items": [
+        {
+          "id": "h-ta",
+          "kind": "kana",
+          "ja": "た",
+          "reading": "た",
+          "romaji": "ta",
+          "meaning": "Bunyi ta",
+          "explanation": "Bunyi ta.",
+          "exampleJa": "たこ",
+          "exampleId": "Gurita",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "ta",
+            "distractors": [
+              "chi",
+              "tsu",
+              "to"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: ta."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi ta.",
+            "answer": "た",
+            "accepted": [
+              "た"
+            ],
+            "hint": "Perhatikan bentuknya: た."
+          }
+        },
+        {
+          "id": "h-chi",
+          "kind": "kana",
+          "ja": "ち",
+          "reading": "ち",
+          "romaji": "chi",
+          "meaning": "Bunyi chi",
+          "explanation": "Dibaca chi, mirip 'ci' Indonesia tetapi tanpa perlu meniru aksen secara berlebihan.",
+          "exampleJa": "ちかく",
+          "exampleId": "Dekat",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "chi",
+            "distractors": [
+              "ta",
+              "tsu",
+              "te"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: chi."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi chi.",
+            "answer": "ち",
+            "accepted": [
+              "ち"
+            ],
+            "hint": "Perhatikan bentuknya: ち."
+          }
+        },
+        {
+          "id": "h-tsu",
+          "kind": "kana",
+          "ja": "つ",
+          "reading": "つ",
+          "romaji": "tsu",
+          "meaning": "Bunyi tsu",
+          "explanation": "Dibaca tsu. っ kecil mempunyai fungsi berbeda: menandai penahanan singkat sebelum konsonan.",
+          "exampleJa": "つき",
+          "exampleId": "Bulan (benda langit)",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "tsu",
+            "distractors": [
+              "chi",
+              "te",
+              "to"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: tsu."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi tsu.",
+            "answer": "つ",
+            "accepted": [
+              "つ"
+            ],
+            "hint": "Perhatikan bentuknya: つ."
+          },
+          "errorTag": "hiragana-shi-tsu"
+        },
+        {
+          "id": "h-te",
+          "kind": "kana",
+          "ja": "て",
+          "reading": "て",
+          "romaji": "te",
+          "meaning": "Bunyi te",
+          "explanation": "Bunyi te.",
+          "exampleJa": "て",
+          "exampleId": "Tangan",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "te",
+            "distractors": [
+              "ta",
+              "chi",
+              "to"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: te."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi te.",
+            "answer": "て",
+            "accepted": [
+              "て"
+            ],
+            "hint": "Perhatikan bentuknya: て."
+          }
+        },
+        {
+          "id": "h-to",
+          "kind": "kana",
+          "ja": "と",
+          "reading": "と",
+          "romaji": "to",
+          "meaning": "Bunyi to",
+          "explanation": "Bunyi to.",
+          "exampleJa": "とけい",
+          "exampleId": "Jam (alat penunjuk waktu)",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "to",
+            "distractors": [
+              "ta",
+              "tsu",
+              "te"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: to."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi to.",
+            "answer": "と",
+            "accepted": [
+              "と"
+            ],
+            "hint": "Perhatikan bentuknya: と."
+          }
+        },
+        {
+          "id": "vocab-tokei",
+          "kind": "vocab",
+          "ja": "とけい",
+          "reading": "とけい",
+          "romaji": "tokei",
+          "meaning": "Jam (alat penunjuk waktu)",
+          "explanation": "時計、とけい, adalah jam atau arloji. 〜じ menyatakan jam tertentu, misalnya いちじ.",
+          "exampleJa": "とけいを みます。",
+          "exampleId": "Saya melihat jam.",
+          "recognition": {
+            "prompt": "Apa makna atau fungsi ungkapan ini?",
+            "answer": "Jam (alat penunjuk waktu)",
+            "distractors": [
+              "Hari ini",
+              "Bulan (benda langit)",
+              "Waktu pagi"
+            ],
+            "hint": "Reading: とけい. Ingat konteks: Saya melihat jam."
+          },
+          "recall": {
+            "prompt": "Tulis kata hiragana untuk jam/arloji.",
+            "answer": "とけい",
+            "accepted": [
+              "とけい",
+              "時計"
+            ],
+            "hint": "Reading: とけい (tokei)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u05",
+      "title": "Baris N & pertanyaan",
+      "canDo": "Mengenali な・に・ぬ・ね・の dan kata なに.",
+      "description": "Baris N memakai bunyi na, ni, nu, ne, no. Mulai peka terhadap bentuk ぬ dan ね.",
+      "items": [
+        {
+          "id": "h-na",
+          "kind": "kana",
+          "ja": "な",
+          "reading": "な",
+          "romaji": "na",
+          "meaning": "Bunyi na",
+          "explanation": "Bunyi na.",
+          "exampleJa": "なまえ",
+          "exampleId": "Nama",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "na",
+            "distractors": [
+              "ni",
+              "nu",
+              "no"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: na."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi na.",
+            "answer": "な",
+            "accepted": [
+              "な"
+            ],
+            "hint": "Perhatikan bentuknya: な."
+          }
+        },
+        {
+          "id": "h-ni",
+          "kind": "kana",
+          "ja": "に",
+          "reading": "に",
+          "romaji": "ni",
+          "meaning": "Bunyi ni",
+          "explanation": "Bunyi ni. Dua bunyi berbeda pada n dan i jangan tertukar dengan ん.",
+          "exampleJa": "にく",
+          "exampleId": "Daging",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "ni",
+            "distractors": [
+              "na",
+              "ne",
+              "no"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: ni."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi ni.",
+            "answer": "に",
+            "accepted": [
+              "に"
+            ],
+            "hint": "Perhatikan bentuknya: に."
+          }
+        },
+        {
+          "id": "h-nu",
+          "kind": "kana",
+          "ja": "ぬ",
+          "reading": "ぬ",
+          "romaji": "nu",
+          "meaning": "Bunyi nu",
+          "explanation": "Bunyi nu. Ada lengkung/putaran akhir; bandingkan dengan ね dan め.",
+          "exampleJa": "ぬの",
+          "exampleId": "Kain",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "nu",
+            "distractors": [
+              "na",
+              "ne",
+              "no"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: nu."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi nu.",
+            "answer": "ぬ",
+            "accepted": [
+              "ぬ"
+            ],
+            "hint": "Perhatikan bentuknya: ぬ."
+          },
+          "errorTag": "hiragana-nu-ne"
+        },
+        {
+          "id": "h-ne",
+          "kind": "kana",
+          "ja": "ね",
+          "reading": "ね",
+          "romaji": "ne",
+          "meaning": "Bunyi ne",
+          "explanation": "Bunyi ne. Bandingkan garis awalnya dengan ぬ.",
+          "exampleJa": "ねこ",
+          "exampleId": "Kucing",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "ne",
+            "distractors": [
+              "nu",
+              "ni",
+              "no"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: ne."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi ne.",
+            "answer": "ね",
+            "accepted": [
+              "ね"
+            ],
+            "hint": "Perhatikan bentuknya: ね."
+          },
+          "errorTag": "hiragana-nu-ne"
+        },
+        {
+          "id": "h-no",
+          "kind": "kana",
+          "ja": "の",
+          "reading": "の",
+          "romaji": "no",
+          "meaning": "Bunyi no",
+          "explanation": "Bunyi no; dalam kalimat juga bisa menjadi partikel penghubung nomina.",
+          "exampleJa": "のり",
+          "exampleId": "Rumput laut nori",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "no",
+            "distractors": [
+              "na",
+              "ne",
+              "ni"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: no."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi no.",
+            "answer": "の",
+            "accepted": [
+              "の"
+            ],
+            "hint": "Perhatikan bentuknya: の."
+          }
+        },
+        {
+          "id": "vocab-nani",
+          "kind": "vocab",
+          "ja": "なに",
+          "reading": "なに",
+          "romaji": "nani",
+          "meaning": "Apa",
+          "explanation": "なに berarti apa. Sebelum ですか, bentuk なん lebih umum.",
+          "exampleJa": "なにを たべますか。",
+          "exampleId": "Apa yang akan kamu makan?",
+          "recognition": {
+            "prompt": "Apa makna atau fungsi ungkapan ini?",
+            "answer": "Apa",
+            "distractors": [
+              "Siapa",
+              "Kapan",
+              "Di mana"
+            ],
+            "hint": "Reading: なに. Ingat konteks: Apa yang akan kamu makan?"
+          },
+          "recall": {
+            "prompt": "Tulis kata tanya 'apa' dalam bentuk bacaan biasa (bukan nan).",
+            "answer": "なに",
+            "accepted": [
+              "なに",
+              "何"
+            ],
+            "hint": "Reading: なに (nani)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u06",
+      "title": "Baris H & bunyi yang berubah",
+      "canDo": "Mengenali は・ひ・ふ・へ・ほ dan memahami は sebagai topik.",
+      "description": "Dalam kata biasa は dibaca ha; sebagai partikel topik dilafalkan wa. Begitu juga へ sebagai partikel arah dibaca e.",
+      "items": [
+        {
+          "id": "h-ha",
+          "kind": "kana",
+          "ja": "は",
+          "reading": "は",
+          "romaji": "ha",
+          "meaning": "Bunyi ha",
+          "explanation": "Dalam kosakata dibaca ha; sebagai partikel topik, dibaca wa.",
+          "exampleJa": "はな",
+          "exampleId": "Bunga",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "ha",
+            "distractors": [
+              "hi",
+              "fu",
+              "he"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: ha."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi ha.",
+            "answer": "は",
+            "accepted": [
+              "は"
+            ],
+            "hint": "Perhatikan bentuknya: は."
+          }
+        },
+        {
+          "id": "h-hi",
+          "kind": "kana",
+          "ja": "ひ",
+          "reading": "ひ",
+          "romaji": "hi",
+          "meaning": "Bunyi hi",
+          "explanation": "Bunyi hi.",
+          "exampleJa": "ひと",
+          "exampleId": "Orang",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "hi",
+            "distractors": [
+              "ha",
+              "fu",
+              "ho"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: hi."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi hi.",
+            "answer": "ひ",
+            "accepted": [
+              "ひ"
+            ],
+            "hint": "Perhatikan bentuknya: ひ."
+          }
+        },
+        {
+          "id": "h-fu",
+          "kind": "kana",
+          "ja": "ふ",
+          "reading": "ふ",
+          "romaji": "fu",
+          "meaning": "Bunyi fu",
+          "explanation": "Dibaca fu. Bunyi f Jepang berbeda sedikit dari f Indonesia; dengarkan audio jika tersedia.",
+          "exampleJa": "ふね",
+          "exampleId": "Kapal",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "fu",
+            "distractors": [
+              "ha",
+              "hi",
+              "he"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: fu."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi fu.",
+            "answer": "ふ",
+            "accepted": [
+              "ふ"
+            ],
+            "hint": "Perhatikan bentuknya: ふ."
+          }
+        },
+        {
+          "id": "h-he",
+          "kind": "kana",
+          "ja": "へ",
+          "reading": "へ",
+          "romaji": "he",
+          "meaning": "Bunyi he",
+          "explanation": "Bunyi he dalam kata biasa. Sebagai partikel arah, dibaca e.",
+          "exampleJa": "へや",
+          "exampleId": "Kamar",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "he",
+            "distractors": [
+              "ha",
+              "hi",
+              "ho"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: he."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi he.",
+            "answer": "へ",
+            "accepted": [
+              "へ"
+            ],
+            "hint": "Perhatikan bentuknya: へ."
+          }
+        },
+        {
+          "id": "h-ho",
+          "kind": "kana",
+          "ja": "ほ",
+          "reading": "ほ",
+          "romaji": "ho",
+          "meaning": "Bunyi ho",
+          "explanation": "Bunyi ho; perhatikan garis tambahan dibanding は.",
+          "exampleJa": "ほし",
+          "exampleId": "Bintang",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "ho",
+            "distractors": [
+              "ha",
+              "fu",
+              "he"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: ho."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi ho.",
+            "answer": "ほ",
+            "accepted": [
+              "ほ"
+            ],
+            "hint": "Perhatikan bentuknya: ほ."
+          },
+          "errorTag": "hiragana-ha-ho"
+        },
+        {
+          "id": "grammar-topic-wa",
+          "kind": "grammar",
+          "ja": "は",
+          "reading": "は",
+          "romaji": "wa",
+          "meaning": "Menandai topik kalimat",
+          "explanation": "Ditulis は, tetapi sebagai partikel topik dibaca wa. Dalam pola A は B です, A adalah topik, bukan otomatis pelaku.",
+          "exampleJa": "わたしは ゆきです。",
+          "exampleId": "Saya Yuki.",
+          "recognition": {
+            "prompt": "Dalam kalimat A は B です, apa fungsi partikel は?",
+            "answer": "Menandai topik kalimat",
+            "distractors": [
+              "Menandai objek langsung",
+              "Menandai pertanyaan",
+              "Menandai kepemilikan"
+            ],
+            "hint": "Reading: は. Ingat konteks: Saya Rafi."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk partikel topik yang dibaca wa.",
+            "answer": "は",
+            "accepted": [
+              "は"
+            ],
+            "hint": "Reading: は (wa)."
+          },
+          "errorTag": "particle-wa"
+        }
+      ]
+    },
+    {
+      "id": "u07",
+      "title": "Baris M & salam siang",
+      "canDo": "Membaca ま・み・む・め・も, lalu menyapa dengan sopan.",
+      "description": "Mulailah membedakan め dan ぬ berdasarkan putaran akhir.",
+      "items": [
+        {
+          "id": "h-ma",
+          "kind": "kana",
+          "ja": "ま",
+          "reading": "ま",
+          "romaji": "ma",
+          "meaning": "Bunyi ma",
+          "explanation": "Bunyi ma.",
+          "exampleJa": "まち",
+          "exampleId": "Kota",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "ma",
+            "distractors": [
+              "mi",
+              "mu",
+              "me"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: ma."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi ma.",
+            "answer": "ま",
+            "accepted": [
+              "ま"
+            ],
+            "hint": "Perhatikan bentuknya: ま."
+          }
+        },
+        {
+          "id": "h-mi",
+          "kind": "kana",
+          "ja": "み",
+          "reading": "み",
+          "romaji": "mi",
+          "meaning": "Bunyi mi",
+          "explanation": "Bunyi mi.",
+          "exampleJa": "みず",
+          "exampleId": "Air",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "mi",
+            "distractors": [
+              "ma",
+              "mu",
+              "mo"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: mi."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi mi.",
+            "answer": "み",
+            "accepted": [
+              "み"
+            ],
+            "hint": "Perhatikan bentuknya: み."
+          }
+        },
+        {
+          "id": "h-mu",
+          "kind": "kana",
+          "ja": "む",
+          "reading": "む",
+          "romaji": "mu",
+          "meaning": "Bunyi mu",
+          "explanation": "Bunyi mu.",
+          "exampleJa": "むし",
+          "exampleId": "Serangga",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "mu",
+            "distractors": [
+              "ma",
+              "mi",
+              "me"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: mu."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi mu.",
+            "answer": "む",
+            "accepted": [
+              "む"
+            ],
+            "hint": "Perhatikan bentuknya: む."
+          }
+        },
+        {
+          "id": "h-me",
+          "kind": "kana",
+          "ja": "め",
+          "reading": "め",
+          "romaji": "me",
+          "meaning": "Bunyi me",
+          "explanation": "Bunyi me. Berbeda dari ぬ yang memiliki putaran akhir tambahan.",
+          "exampleJa": "め",
+          "exampleId": "Mata",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "me",
+            "distractors": [
+              "mi",
+              "mu",
+              "mo"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: me."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi me.",
+            "answer": "め",
+            "accepted": [
+              "め"
+            ],
+            "hint": "Perhatikan bentuknya: め."
+          },
+          "errorTag": "hiragana-nu-ne"
+        },
+        {
+          "id": "h-mo",
+          "kind": "kana",
+          "ja": "も",
+          "reading": "も",
+          "romaji": "mo",
+          "meaning": "Bunyi mo",
+          "explanation": "Bunyi mo; sebagai partikel bisa berarti 'juga'.",
+          "exampleJa": "もも",
+          "exampleId": "Buah persik",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "mo",
+            "distractors": [
+              "ma",
+              "mi",
+              "mu"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: mo."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi mo.",
+            "answer": "も",
+            "accepted": [
+              "も"
+            ],
+            "hint": "Perhatikan bentuknya: も."
+          }
+        },
+        {
+          "id": "greeting-day",
+          "kind": "phrase",
+          "ja": "こんにちは",
+          "reading": "こんにちは",
+          "romaji": "konnichiwa",
+          "meaning": "Halo / selamat siang",
+          "explanation": "Sapaan umum pada siang hari. Ditulis こんにちは; は terakhir dilafalkan wa.",
+          "exampleJa": "こんにちは、たなかさん。",
+          "exampleId": "Halo, Tanaka.",
+          "recognition": {
+            "prompt": "Apa makna atau fungsi ungkapan ini?",
+            "answer": "Halo / selamat siang",
+            "distractors": [
+              "Selamat pagi (akrab)",
+              "Selamat malam",
+              "Maaf"
+            ],
+            "hint": "Reading: こんにちは. Ingat konteks: Halo, Tanaka."
+          },
+          "recall": {
+            "prompt": "Tulis sapaan hiragana yang dipakai pada siang hari.",
+            "answer": "こんにちは",
+            "accepted": [
+              "こんにちは"
+            ],
+            "hint": "Reading: こんにちは (konnichiwa)."
+          },
+          "errorTag": "greeting"
+        }
+      ]
+    },
+    {
+      "id": "u08",
+      "title": "Bunyi Y dan R",
+      "canDo": "Membaca や・ゆ・よ dan ら・り・る・れ・ろ.",
+      "description": "Baris Y hanya memiliki ya, yu, yo. Baris R Jepang biasanya berupa ketukan lidah singkat, bukan r yang digulung panjang.",
+      "items": [
+        {
+          "id": "h-ya",
+          "kind": "kana",
+          "ja": "や",
+          "reading": "や",
+          "romaji": "ya",
+          "meaning": "Bunyi ya",
+          "explanation": "Bunyi ya.",
+          "exampleJa": "やま",
+          "exampleId": "Gunung",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "ya",
+            "distractors": [
+              "yu",
+              "yo",
+              "ra"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: ya."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi ya.",
+            "answer": "や",
+            "accepted": [
+              "や"
+            ],
+            "hint": "Perhatikan bentuknya: や."
+          }
+        },
+        {
+          "id": "h-yu",
+          "kind": "kana",
+          "ja": "ゆ",
+          "reading": "ゆ",
+          "romaji": "yu",
+          "meaning": "Bunyi yu",
+          "explanation": "Bunyi yu.",
+          "exampleJa": "ゆき",
+          "exampleId": "Salju",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "yu",
+            "distractors": [
+              "ya",
+              "yo",
+              "ru"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: yu."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi yu.",
+            "answer": "ゆ",
+            "accepted": [
+              "ゆ"
+            ],
+            "hint": "Perhatikan bentuknya: ゆ."
+          }
+        },
+        {
+          "id": "h-yo",
+          "kind": "kana",
+          "ja": "よ",
+          "reading": "よ",
+          "romaji": "yo",
+          "meaning": "Bunyi yo",
+          "explanation": "Bunyi yo.",
+          "exampleJa": "よる",
+          "exampleId": "Malam",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "yo",
+            "distractors": [
+              "ya",
+              "yu",
+              "ro"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: yo."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi yo.",
+            "answer": "よ",
+            "accepted": [
+              "よ"
+            ],
+            "hint": "Perhatikan bentuknya: よ."
+          }
+        },
+        {
+          "id": "h-ra",
+          "kind": "kana",
+          "ja": "ら",
+          "reading": "ら",
+          "romaji": "ra",
+          "meaning": "Bunyi ra",
+          "explanation": "Bunyi ra. Gunakan ketukan lidah singkat.",
+          "exampleJa": "らく",
+          "exampleId": "Nyaman / ringan",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "ra",
+            "distractors": [
+              "ri",
+              "ru",
+              "ro"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: ra."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi ra.",
+            "answer": "ら",
+            "accepted": [
+              "ら"
+            ],
+            "hint": "Perhatikan bentuknya: ら."
+          }
+        },
+        {
+          "id": "h-ri",
+          "kind": "kana",
+          "ja": "り",
+          "reading": "り",
+          "romaji": "ri",
+          "meaning": "Bunyi ri",
+          "explanation": "Bunyi ri; bentuknya mirip い pada beberapa font.",
+          "exampleJa": "りす",
+          "exampleId": "Tupai",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "ri",
+            "distractors": [
+              "ra",
+              "ru",
+              "re"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: ri."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi ri.",
+            "answer": "り",
+            "accepted": [
+              "り"
+            ],
+            "hint": "Perhatikan bentuknya: り."
+          },
+          "errorTag": "hiragana-i-ri"
+        },
+        {
+          "id": "h-ru",
+          "kind": "kana",
+          "ja": "る",
+          "reading": "る",
+          "romaji": "ru",
+          "meaning": "Bunyi ru",
+          "explanation": "Bunyi ru. Bandingkan lengkung akhirnya dengan ろ.",
+          "exampleJa": "るす",
+          "exampleId": "Tidak sedang di rumah",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "ru",
+            "distractors": [
+              "ri",
+              "re",
+              "ro"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: ru."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi ru.",
+            "answer": "る",
+            "accepted": [
+              "る"
+            ],
+            "hint": "Perhatikan bentuknya: る."
+          },
+          "errorTag": "hiragana-ru-ro"
+        },
+        {
+          "id": "h-re",
+          "kind": "kana",
+          "ja": "れ",
+          "reading": "れ",
+          "romaji": "re",
+          "meaning": "Bunyi re",
+          "explanation": "Bunyi re. Bedakan れ dan ね berdasarkan bagian akhirnya.",
+          "exampleJa": "れきし",
+          "exampleId": "Sejarah",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "re",
+            "distractors": [
+              "ra",
+              "ri",
+              "ro"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: re."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi re.",
+            "answer": "れ",
+            "accepted": [
+              "れ"
+            ],
+            "hint": "Perhatikan bentuknya: れ."
+          }
+        },
+        {
+          "id": "h-ro",
+          "kind": "kana",
+          "ja": "ろ",
+          "reading": "ろ",
+          "romaji": "ro",
+          "meaning": "Bunyi ro",
+          "explanation": "Bunyi ro. Tidak memiliki putaran tertutup akhir seperti る.",
+          "exampleJa": "ろく",
+          "exampleId": "Enam",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "ro",
+            "distractors": [
+              "ra",
+              "ru",
+              "re"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: ro."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi ro.",
+            "answer": "ろ",
+            "accepted": [
+              "ろ"
+            ],
+            "hint": "Perhatikan bentuknya: ろ."
+          },
+          "errorTag": "hiragana-ru-ro"
+        }
+      ]
+    },
+    {
+      "id": "u09",
+      "title": "Aksara akhir & perkenalan",
+      "canDo": "Mengenali わ・を・ん dan menggunakan pola A は B です.",
+      "description": "Setelah unit ini, 46 hiragana dasar sudah diperkenalkan. Aksara yang dimodifikasi masih akan dipelajari bertahap.",
+      "items": [
+        {
+          "id": "h-wa",
+          "kind": "kana",
+          "ja": "わ",
+          "reading": "わ",
+          "romaji": "wa",
+          "meaning": "Bunyi wa",
+          "explanation": "Bunyi wa; berbeda dari partikel topik は yang juga diucapkan wa.",
+          "exampleJa": "わたし",
+          "exampleId": "Saya",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "wa",
+            "distractors": [
+              "ra",
+              "wo",
+              "ne"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: wa."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi wa.",
+            "answer": "わ",
+            "accepted": [
+              "わ"
+            ],
+            "hint": "Perhatikan bentuknya: わ."
+          }
+        },
+        {
+          "id": "h-wo",
+          "kind": "kana",
+          "ja": "を",
+          "reading": "を",
+          "romaji": "wo",
+          "meaning": "Bunyi o",
+          "explanation": "を biasanya digunakan sebagai partikel objek dan dilafalkan o dalam bahasa Jepang modern. Untuk IME tulis wo.",
+          "exampleJa": "みずを のみます。",
+          "exampleId": "Saya minum air.",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini ketika dipakai sebagai partikel objek?",
+            "answer": "o",
+            "distractors": [
+              "wa",
+              "no",
+              "u"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: o."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk partikel objek yang dibaca o (IME: wo).",
+            "answer": "を",
+            "accepted": [
+              "を"
+            ],
+            "hint": "Perhatikan bentuknya: を."
+          },
+          "errorTag": "particle-wo"
+        },
+        {
+          "id": "h-n",
+          "kind": "kana",
+          "ja": "ん",
+          "reading": "ん",
+          "romaji": "n",
+          "meaning": "Bunyi n",
+          "explanation": "Bunyi nasal n. Dalam kata Jepang biasa tidak muncul di awal kata.",
+          "exampleJa": "ほん",
+          "exampleId": "Buku",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "n",
+            "distractors": [
+              "na",
+              "ni",
+              "mu"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: n."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk bunyi nasal n.",
+            "answer": "ん",
+            "accepted": [
+              "ん"
+            ],
+            "hint": "Perhatikan bentuknya: ん."
+          }
+        },
+        {
+          "id": "vocab-watashi",
+          "kind": "vocab",
+          "ja": "わたし",
+          "reading": "わたし",
+          "romaji": "watashi",
+          "meaning": "Saya",
+          "explanation": "Kata ganti orang pertama yang dapat dipakai dalam situasi umum dan sopan.",
+          "exampleJa": "わたしは がくせいです。",
+          "exampleId": "Saya seorang pelajar.",
+          "recognition": {
+            "prompt": "Apa makna atau fungsi ungkapan ini?",
+            "answer": "Saya",
+            "distractors": [
+              "Kamu",
+              "Dia (laki-laki)",
+              "Kami"
+            ],
+            "hint": "Reading: わたし. Ingat konteks: Saya seorang pelajar."
+          },
+          "recall": {
+            "prompt": "Tulis hiragana untuk kata ganti 'saya' yang dipakai dalam situasi umum.",
+            "answer": "わたし",
+            "accepted": [
+              "わたし",
+              "私"
+            ],
+            "hint": "Reading: わたし (watashi)."
+          }
+        },
+        {
+          "id": "grammar-desu",
+          "kind": "grammar",
+          "ja": "です",
+          "reading": "です",
+          "romaji": "desu",
+          "meaning": "Kopula sopan (adalah)",
+          "explanation": "です dipakai untuk pernyataan sopan, misalnya A は B です. Tidak perlu menerjemahkannya menjadi 'adalah' setiap kali dalam bahasa Indonesia.",
+          "exampleJa": "わたしは がくせいです。",
+          "exampleId": "Saya seorang pelajar.",
+          "recognition": {
+            "prompt": "Apa makna atau fungsi ungkapan ini?",
+            "answer": "Kopula sopan (adalah)",
+            "distractors": [
+              "Partikel topik",
+              "Kopula negatif saja",
+              "Penanda waktu lampau"
+            ],
+            "hint": "Reading: です. Ingat konteks: Saya seorang pelajar."
+          },
+          "recall": {
+            "prompt": "Tulis bentuk hiragana kopula SOPAN untuk pernyataan positif sederhana.",
+            "answer": "です",
+            "accepted": [
+              "です"
+            ],
+            "hint": "Reading: です (desu)."
+          },
+          "errorTag": "copula-desu"
+        },
+        {
+          "id": "intro-student",
+          "kind": "phrase",
+          "ja": "がくせいです",
+          "reading": "がくせいです",
+          "romaji": "gakusei desu",
+          "meaning": "Saya seorang pelajar",
+          "explanation": "Subjek dapat dihilangkan apabila sudah jelas dari konteks. Ini contoh jawaban sopan tentang status diri.",
+          "exampleJa": "こんにちは。がくせいです。",
+          "exampleId": "Halo. Saya seorang pelajar.",
+          "recognition": {
+            "prompt": "Apa makna atau fungsi ungkapan ini?",
+            "answer": "Saya seorang pelajar",
+            "distractors": [
+              "Saya seorang guru",
+              "Saya sedang makan",
+              "Ini sekolah"
+            ],
+            "hint": "Reading: がくせいです. Ingat konteks: Halo. Saya seorang pelajar."
+          },
+          "recall": {
+            "prompt": "Tulis 'Saya seorang pelajar' secara sopan tanpa menyebut kata ganti saya.",
+            "answer": "がくせいです",
+            "accepted": [
+              "がくせいです",
+              "学生です",
+              "がくせいです。",
+              "学生です。"
+            ],
+            "hint": "Reading: がくせいです (gakusei desu)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u10",
+      "title": "Katakana awal & bunyi tambahan",
+      "canDo": "Mengenali lima vokal katakana dan mengenali tanda tambahan pada aksara.",
+      "description": "Katakana lazim dipakai untuk kata serapan, nama asing, dan penekanan. Pelajari perbedaan bentuk dari hiragana.",
+      "items": [
+        {
+          "id": "k-a",
+          "kind": "kana",
+          "ja": "ア",
+          "reading": "ア",
+          "romaji": "a",
+          "meaning": "Bunyi a",
+          "explanation": "Katakana ア berbunyi a, sama dengan hiragana あ.",
+          "exampleJa": "アイス",
+          "exampleId": "Es / es krim (tergantung konteks)",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "a",
+            "distractors": [
+              "i",
+              "u",
+              "o"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: a."
+          },
+          "recall": {
+            "prompt": "Tulis katakana untuk bunyi a.",
+            "answer": "ア",
+            "accepted": [
+              "ア"
+            ],
+            "hint": "Perhatikan bentuknya: ア."
+          }
+        },
+        {
+          "id": "k-i",
+          "kind": "kana",
+          "ja": "イ",
+          "reading": "イ",
+          "romaji": "i",
+          "meaning": "Bunyi i",
+          "explanation": "Katakana イ berbunyi i, sama dengan い.",
+          "exampleJa": "イス",
+          "exampleId": "Kursi (penulisan katakana)",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "i",
+            "distractors": [
+              "a",
+              "e",
+              "o"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: i."
+          },
+          "recall": {
+            "prompt": "Tulis katakana untuk bunyi i.",
+            "answer": "イ",
+            "accepted": [
+              "イ"
+            ],
+            "hint": "Perhatikan bentuknya: イ."
+          }
+        },
+        {
+          "id": "k-u",
+          "kind": "kana",
+          "ja": "ウ",
+          "reading": "ウ",
+          "romaji": "u",
+          "meaning": "Bunyi u",
+          "explanation": "Katakana ウ berbunyi u, sama dengan う.",
+          "exampleJa": "ウサギ",
+          "exampleId": "Kelinci (penulisan katakana)",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "u",
+            "distractors": [
+              "a",
+              "i",
+              "e"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: u."
+          },
+          "recall": {
+            "prompt": "Tulis katakana untuk bunyi u.",
+            "answer": "ウ",
+            "accepted": [
+              "ウ"
+            ],
+            "hint": "Perhatikan bentuknya: ウ."
+          }
+        },
+        {
+          "id": "k-e",
+          "kind": "kana",
+          "ja": "エ",
+          "reading": "エ",
+          "romaji": "e",
+          "meaning": "Bunyi e",
+          "explanation": "Katakana エ berbunyi e; bentuk sudutnya berbeda dari え.",
+          "exampleJa": "エアコン",
+          "exampleId": "AC / pendingin udara",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "e",
+            "distractors": [
+              "i",
+              "u",
+              "o"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: e."
+          },
+          "recall": {
+            "prompt": "Tulis katakana untuk bunyi e.",
+            "answer": "エ",
+            "accepted": [
+              "エ"
+            ],
+            "hint": "Perhatikan bentuknya: エ."
+          }
+        },
+        {
+          "id": "k-o",
+          "kind": "kana",
+          "ja": "オ",
+          "reading": "オ",
+          "romaji": "o",
+          "meaning": "Bunyi o",
+          "explanation": "Katakana オ berbunyi o, sama dengan お.",
+          "exampleJa": "オイル",
+          "exampleId": "Minyak (kata serapan)",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "o",
+            "distractors": [
+              "a",
+              "u",
+              "e"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: o."
+          },
+          "recall": {
+            "prompt": "Tulis katakana untuk bunyi o.",
+            "answer": "オ",
+            "accepted": [
+              "オ"
+            ],
+            "hint": "Perhatikan bentuknya: オ."
+          }
+        },
+        {
+          "id": "kana-dakuten",
+          "kind": "grammar",
+          "ja": "が",
+          "reading": "が",
+          "romaji": "ga",
+          "meaning": "Bunyi ga (か + dakuten)",
+          "explanation": "Tanda ゛ mengubah か menjadi が, misalnya ka menjadi ga. Pada は, dakuten menghasilkan ba, sedangkan ゜ (handakuten) menghasilkan pa.",
+          "exampleJa": "がくせい",
+          "exampleId": "Pelajar",
+          "recognition": {
+            "prompt": "Apa perubahan bunyi yang diwakili aksara ini?",
+            "answer": "Bunyi ga (か + dakuten)",
+            "distractors": [
+              "Bunyi ka (tanpa dakuten)",
+              "Bunyi pa",
+              "Bunyi sha"
+            ],
+            "hint": "Reading: が. Ingat konteks: Pelajar"
+          },
+          "recall": {
+            "prompt": "Tulis hiragana ga (ka dengan dakuten).",
+            "answer": "が",
+            "accepted": [
+              "が"
+            ],
+            "hint": "Reading: が (ga)."
+          },
+          "errorTag": "dakuten"
+        },
+        {
+          "id": "kana-yoon",
+          "kind": "grammar",
+          "ja": "きゃ",
+          "reading": "きゃ",
+          "romaji": "kya",
+          "meaning": "Bunyi kya (yōon)",
+          "explanation": "ゃ kecil digabung dengan き menjadi きゃ, satu mora. きや memakai や besar dan dibaca ki-ya.",
+          "exampleJa": "きゃく",
+          "exampleId": "Tamu / pelanggan",
+          "recognition": {
+            "prompt": "Bagaimana bunyi kombinasi aksara ini?",
+            "answer": "Bunyi kya (yōon)",
+            "distractors": [
+              "Bunyi ki-ya (dua mora)",
+              "Bunyi ka",
+              "Bunyi gyu"
+            ],
+            "hint": "Reading: きゃ. Ingat konteks: Tamu / pelanggan"
+          },
+          "recall": {
+            "prompt": "Tulis hiragana kya dengan ゃ kecil.",
+            "answer": "きゃ",
+            "accepted": [
+              "きゃ"
+            ],
+            "hint": "Reading: きゃ (kya)."
+          },
+          "errorTag": "yoon"
+        },
+        {
+          "id": "kana-sokuon",
+          "kind": "grammar",
+          "ja": "っ",
+          "reading": "っ",
+          "romaji": "(sokuon)",
+          "meaning": "Penahanan singkat sebelum konsonan",
+          "explanation": "っ kecil bukan bunyi tsu penuh. Di がっこう, ada penahanan singkat sebelum k; panjang bunyi bermakna.",
+          "exampleJa": "がっこう",
+          "exampleId": "Sekolah",
+          "recognition": {
+            "prompt": "Apa fungsi hiragana kecil ini?",
+            "answer": "Penahanan singkat sebelum konsonan",
+            "distractors": [
+              "Bunyi tsu biasa",
+              "Penanda vokal panjang",
+              "Partikel objek"
+            ],
+            "hint": "Reading: っ. Ingat konteks: Sekolah"
+          },
+          "recall": {
+            "prompt": "Tulis hiragana kecil yang menandai penahanan konsonan (sokuon).",
+            "answer": "っ",
+            "accepted": [
+              "っ"
+            ],
+            "hint": "Reading: っ ((sokuon))."
+          },
+          "errorTag": "sokuon"
+        }
+      ]
+    },
+    {
+      "id": "u11",
+      "title": "Katakana K & menu kafe",
+      "canDo": "Mengenali カ・キ・ク・ケ・コ dan membaca beberapa kata serapan.",
+      "description": "Kata serapan tidak selalu dilafalkan sama dengan bahasa asal. Tanda ー memperpanjang vokal sebelumnya.",
+      "items": [
+        {
+          "id": "k-ka",
+          "kind": "kana",
+          "ja": "カ",
+          "reading": "カ",
+          "romaji": "ka",
+          "meaning": "Bunyi ka",
+          "explanation": "Katakana カ berbunyi ka; mirip 力 (kanji chikara), tetapi di sini adalah kana.",
+          "exampleJa": "カメラ",
+          "exampleId": "Kamera",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "ka",
+            "distractors": [
+              "ki",
+              "ku",
+              "ko"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: ka."
+          },
+          "recall": {
+            "prompt": "Tulis katakana untuk bunyi ka.",
+            "answer": "カ",
+            "accepted": [
+              "カ"
+            ],
+            "hint": "Perhatikan bentuknya: カ."
+          }
+        },
+        {
+          "id": "k-ki",
+          "kind": "kana",
+          "ja": "キ",
+          "reading": "キ",
+          "romaji": "ki",
+          "meaning": "Bunyi ki",
+          "explanation": "Katakana キ berbunyi ki, berbeda dari hiragana き.",
+          "exampleJa": "キウイ",
+          "exampleId": "Kiwi",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "ki",
+            "distractors": [
+              "ka",
+              "ke",
+              "ko"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: ki."
+          },
+          "recall": {
+            "prompt": "Tulis katakana untuk bunyi ki.",
+            "answer": "キ",
+            "accepted": [
+              "キ"
+            ],
+            "hint": "Perhatikan bentuknya: キ."
+          }
+        },
+        {
+          "id": "k-ku",
+          "kind": "kana",
+          "ja": "ク",
+          "reading": "ク",
+          "romaji": "ku",
+          "meaning": "Bunyi ku",
+          "explanation": "Katakana ク berbunyi ku.",
+          "exampleJa": "クラス",
+          "exampleId": "Kelas",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "ku",
+            "distractors": [
+              "ki",
+              "ke",
+              "ko"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: ku."
+          },
+          "recall": {
+            "prompt": "Tulis katakana untuk bunyi ku.",
+            "answer": "ク",
+            "accepted": [
+              "ク"
+            ],
+            "hint": "Perhatikan bentuknya: ク."
+          }
+        },
+        {
+          "id": "k-ke",
+          "kind": "kana",
+          "ja": "ケ",
+          "reading": "ケ",
+          "romaji": "ke",
+          "meaning": "Bunyi ke",
+          "explanation": "Katakana ケ berbunyi ke.",
+          "exampleJa": "ケーキ",
+          "exampleId": "Kue",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "ke",
+            "distractors": [
+              "ka",
+              "ki",
+              "ku"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: ke."
+          },
+          "recall": {
+            "prompt": "Tulis katakana untuk bunyi ke.",
+            "answer": "ケ",
+            "accepted": [
+              "ケ"
+            ],
+            "hint": "Perhatikan bentuknya: ケ."
+          }
+        },
+        {
+          "id": "k-ko",
+          "kind": "kana",
+          "ja": "コ",
+          "reading": "コ",
+          "romaji": "ko",
+          "meaning": "Bunyi ko",
+          "explanation": "Katakana コ berbunyi ko.",
+          "exampleJa": "コーヒー",
+          "exampleId": "Kopi",
+          "recognition": {
+            "prompt": "Apa bunyi aksara ini?",
+            "answer": "ko",
+            "distractors": [
+              "ka",
+              "ku",
+              "ke"
+            ],
+            "hint": "Coba ucapkan bunyi dalam romaji: ko."
+          },
+          "recall": {
+            "prompt": "Tulis katakana untuk bunyi ko.",
+            "answer": "コ",
+            "accepted": [
+              "コ"
+            ],
+            "hint": "Perhatikan bentuknya: コ."
+          }
+        },
+        {
+          "id": "vocab-coffee",
+          "kind": "vocab",
+          "ja": "コーヒー",
+          "reading": "コーヒー",
+          "romaji": "koohii",
+          "meaning": "Kopi",
+          "explanation": "Kata serapan untuk kopi. Dua ー memperpanjang vokal o dan i. Jangan menghilangkan tanda panjang pada tulisan.",
+          "exampleJa": "コーヒーを おねがいします。",
+          "exampleId": "Kopi, tolong.",
+          "recognition": {
+            "prompt": "Apa makna atau fungsi ungkapan ini?",
+            "answer": "Kopi",
+            "distractors": [
+              "Teh",
+              "Susu",
+              "Air"
+            ],
+            "hint": "Reading: コーヒー. Ingat konteks: Kopi, tolong."
+          },
+          "recall": {
+            "prompt": "Tulis 'kopi' dalam katakana, termasuk tanda vokal panjang.",
+            "answer": "コーヒー",
+            "accepted": [
+              "コーヒー"
+            ],
+            "hint": "Reading: コーヒー (koohii)."
+          },
+          "errorTag": "long-vowel"
+        },
+        {
+          "id": "vocab-cake",
+          "kind": "vocab",
+          "ja": "ケーキ",
+          "reading": "ケーキ",
+          "romaji": "keeki",
+          "meaning": "Kue (cake)",
+          "explanation": "Kata serapan cake. ー memperpanjang vokal e.",
+          "exampleJa": "ケーキも おねがいします。",
+          "exampleId": "Kue juga, tolong.",
+          "recognition": {
+            "prompt": "Apa makna atau fungsi ungkapan ini?",
+            "answer": "Kue (cake)",
+            "distractors": [
+              "Kopi",
+              "Nasi",
+              "Roti"
+            ],
+            "hint": "Reading: ケーキ. Ingat konteks: Kue juga, tolong."
+          },
+          "recall": {
+            "prompt": "Tulis 'cake/kue' dalam katakana, termasuk tanda vokal panjang.",
+            "answer": "ケーキ",
+            "accepted": [
+              "ケーキ"
+            ],
+            "hint": "Reading: ケーキ (keeki)."
+          },
+          "errorTag": "long-vowel"
+        }
+      ]
+    },
+    {
+      "id": "u12",
+      "title": "Dialog pemula: memesan & bertanya",
+      "canDo": "Meminta air atau kopi, bertanya dengan sopan, memahami angka/jam dasar.",
+      "description": "Baca contoh sebagai dialog mandiri. Coba ucapkan perlahan, jawab pertanyaan, lalu periksa makna.",
+      "items": [
+        {
+          "id": "phrase-thanks",
+          "kind": "phrase",
+          "ja": "ありがとうございます",
+          "reading": "ありがとうございます",
+          "romaji": "arigatou gozaimasu",
+          "meaning": "Terima kasih (sopan)",
+          "explanation": "Bentuk sopan dari ありがとう; berguna kepada petugas atau orang yang baru dikenal.",
+          "exampleJa": "ありがとうございます、たなかさん。",
+          "exampleId": "Terima kasih, Tanaka.",
+          "recognition": {
+            "prompt": "Apa makna atau fungsi ungkapan ini?",
+            "answer": "Terima kasih (sopan)",
+            "distractors": [
+              "Mohon maaf",
+              "Selamat pagi",
+              "Tolong tunggu"
+            ],
+            "hint": "Reading: ありがとうございます. Ingat konteks: Terima kasih, Tanaka."
+          },
+          "recall": {
+            "prompt": "Tulis ungkapan hiragana lengkap untuk 'terima kasih' bentuk sopan.",
+            "answer": "ありがとうございます",
+            "accepted": [
+              "ありがとうございます",
+              "ありがとうございます。"
+            ],
+            "hint": "Reading: ありがとうございます (arigatou gozaimasu)."
+          }
+        },
+        {
+          "id": "phrase-excuse",
+          "kind": "phrase",
+          "ja": "すみません",
+          "reading": "すみません",
+          "romaji": "sumimasen",
+          "meaning": "Permisi / maaf",
+          "explanation": "Dapat digunakan untuk menarik perhatian secara sopan atau meminta maaf.",
+          "exampleJa": "すみません、みずを おねがいします。",
+          "exampleId": "Permisi, tolong air putih.",
+          "recognition": {
+            "prompt": "Apa makna atau fungsi ungkapan ini?",
+            "answer": "Permisi / maaf",
+            "distractors": [
+              "Selamat siang",
+              "Silakan masuk",
+              "Saya mengerti"
+            ],
+            "hint": "Reading: すみません. Ingat konteks: Permisi, tolong air putih."
+          },
+          "recall": {
+            "prompt": "Tulis ungkapan hiragana yang berarti 'permisi/maaf' (bentuk sopan ini).",
+            "answer": "すみません",
+            "accepted": [
+              "すみません",
+              "すみません。"
+            ],
+            "hint": "Reading: すみません (sumimasen)."
+          }
+        },
+        {
+          "id": "vocab-water",
+          "kind": "vocab",
+          "ja": "みず",
+          "reading": "みず",
+          "romaji": "mizu",
+          "meaning": "Air",
+          "explanation": "水 berarti air; お水 juga umum sebagai sebutan sopan, terutama saat memesan.",
+          "exampleJa": "みずを のみます。",
+          "exampleId": "Saya minum air.",
+          "recognition": {
+            "prompt": "Apa makna atau fungsi ungkapan ini?",
+            "answer": "Air",
+            "distractors": [
+              "Kopi",
+              "Teh",
+              "Makanan"
+            ],
+            "hint": "Reading: みず. Ingat konteks: Saya minum air."
+          },
+          "recall": {
+            "prompt": "Tulis kata dasar hiragana untuk air, tanpa awalan sopan お.",
+            "answer": "みず",
+            "accepted": [
+              "みず",
+              "水"
+            ],
+            "hint": "Reading: みず (mizu)."
+          }
+        },
+        {
+          "id": "phrase-request",
+          "kind": "phrase",
+          "ja": "おねがいします",
+          "reading": "おねがいします",
+          "romaji": "onegaishimasu",
+          "meaning": "Tolong / saya mohon",
+          "explanation": "Ungkapan sopan untuk meminta sesuatu. Pola benda + を + おねがいします dapat dipakai saat memesan.",
+          "exampleJa": "コーヒーを おねがいします。",
+          "exampleId": "Kopi, tolong.",
+          "recognition": {
+            "prompt": "Apa makna atau fungsi ungkapan ini?",
+            "answer": "Tolong / saya mohon",
+            "distractors": [
+              "Tidak perlu",
+              "Terima kasih (sopan)",
+              "Selamat datang"
+            ],
+            "hint": "Reading: おねがいします. Ingat konteks: Kopi, tolong."
+          },
+          "recall": {
+            "prompt": "Tulis ungkapan hiragana 'tolong/saya mohon' untuk membuat permintaan sopan.",
+            "answer": "おねがいします",
+            "accepted": [
+              "おねがいします",
+              "お願いします",
+              "おねがいします。",
+              "お願いします。"
+            ],
+            "hint": "Reading: おねがいします (onegaishimasu)."
+          }
+        },
+        {
+          "id": "grammar-question-ka",
+          "kind": "grammar",
+          "ja": "か",
+          "reading": "か",
+          "romaji": "ka",
+          "meaning": "Penanda pertanyaan",
+          "explanation": "Dalam pola sopan A ですか, か menandai pertanyaan. か juga punya fungsi lain dalam konteks berbeda.",
+          "exampleJa": "これは みずですか。",
+          "exampleId": "Apakah ini air?",
+          "recognition": {
+            "prompt": "Dalam kalimat これは みずですか, apa fungsi か?",
+            "answer": "Penanda pertanyaan",
+            "distractors": [
+              "Menandai topik",
+              "Menandai objek langsung",
+              "Menandai kepemilikan"
+            ],
+            "hint": "Reading: か. Ingat konteks: Apakah ini air?"
+          },
+          "recall": {
+            "prompt": "Tulis hiragana partikel di akhir kalimat sopan untuk menandai pertanyaan.",
+            "answer": "か",
+            "accepted": [
+              "か"
+            ],
+            "hint": "Reading: か (ka)."
+          },
+          "errorTag": "particle-question-ka"
+        },
+        {
+          "id": "phrase-water-request",
+          "kind": "phrase",
+          "ja": "みずをおねがいします",
+          "reading": "みずをおねがいします",
+          "romaji": "mizu o onegaishimasu",
+          "meaning": "Tolong air putih",
+          "explanation": "Benda + を + おねがいします adalah pola permintaan. Partikel を diucapkan o, tetapi ditulis を.",
+          "exampleJa": "すみません。みずを おねがいします。",
+          "exampleId": "Permisi. Tolong air putih.",
+          "recognition": {
+            "prompt": "Apa makna atau fungsi ungkapan ini?",
+            "answer": "Tolong air putih",
+            "distractors": [
+              "Tolong kopi",
+              "Apakah ini air?",
+              "Saya suka air"
+            ],
+            "hint": "Reading: みずをおねがいします. Ingat konteks: Permisi. Tolong air putih."
+          },
+          "recall": {
+            "prompt": "Tulis permintaan sopan 'Tolong air putih' memakai partikel objek.",
+            "answer": "みずをおねがいします",
+            "accepted": [
+              "みずをおねがいします",
+              "みずをお願いします",
+              "水をおねがいします",
+              "水をお願いします",
+              "みずを おねがいします",
+              "みずをおねがいします。",
+              "水をお願いします。",
+              "おみずをおねがいします",
+              "お水をお願いします"
+            ],
+            "hint": "Reading: みずをおねがいします (mizu o onegaishimasu)."
+          },
+          "errorTag": "particle-wo"
+        },
+        {
+          "id": "vocab-one",
+          "kind": "vocab",
+          "ja": "いち",
+          "reading": "いち",
+          "romaji": "ichi",
+          "meaning": "Satu",
+          "explanation": "Bilangan dasar satu. Pada jam, いちじ berarti pukul satu.",
+          "exampleJa": "いちじです。",
+          "exampleId": "Sekarang pukul satu.",
+          "recognition": {
+            "prompt": "Apa makna atau fungsi ungkapan ini?",
+            "answer": "Satu",
+            "distractors": [
+              "Dua",
+              "Tiga",
+              "Sepuluh"
+            ],
+            "hint": "Reading: いち. Ingat konteks: Sekarang pukul satu."
+          },
+          "recall": {
+            "prompt": "Tulis bacaan hiragana bilangan dasar satu.",
+            "answer": "いち",
+            "accepted": [
+              "いち",
+              "一"
+            ],
+            "hint": "Reading: いち (ichi)."
+          }
+        },
+        {
+          "id": "vocab-two",
+          "kind": "vocab",
+          "ja": "に",
+          "reading": "に",
+          "romaji": "ni",
+          "meaning": "Dua",
+          "explanation": "Bilangan dasar dua. にじ berarti pukul dua.",
+          "exampleJa": "にじです。",
+          "exampleId": "Sekarang pukul dua.",
+          "recognition": {
+            "prompt": "Apa makna atau fungsi ungkapan ini?",
+            "answer": "Dua",
+            "distractors": [
+              "Satu",
+              "Tiga",
+              "Empat"
+            ],
+            "hint": "Reading: に. Ingat konteks: Sekarang pukul dua."
+          },
+          "recall": {
+            "prompt": "Tulis bacaan hiragana bilangan dasar dua.",
+            "answer": "に",
+            "accepted": [
+              "に",
+              "二"
+            ],
+            "hint": "Reading: に (ni)."
+          }
+        },
+        {
+          "id": "vocab-three",
+          "kind": "vocab",
+          "ja": "さん",
+          "reading": "さん",
+          "romaji": "san",
+          "meaning": "Tiga",
+          "explanation": "Bilangan dasar tiga. Jangan keliru dengan akhiran nama 〜さん yang memiliki fungsi berbeda.",
+          "exampleJa": "さんじです。",
+          "exampleId": "Sekarang pukul tiga.",
+          "recognition": {
+            "prompt": "Apa makna atau fungsi ungkapan ini?",
+            "answer": "Tiga",
+            "distractors": [
+              "Dua",
+              "Empat",
+              "Lima"
+            ],
+            "hint": "Reading: さん. Ingat konteks: Sekarang pukul tiga."
+          },
+          "recall": {
+            "prompt": "Tulis bacaan hiragana bilangan dasar tiga.",
+            "answer": "さん",
+            "accepted": [
+              "さん",
+              "三"
+            ],
+            "hint": "Reading: さん (san)."
+          }
+        },
+        {
+          "id": "phrase-what-time",
+          "kind": "phrase",
+          "ja": "いまなんじですか",
+          "reading": "いまなんじですか",
+          "romaji": "ima nanji desu ka",
+          "meaning": "Sekarang pukul berapa?",
+          "explanation": "なんじ berarti pukul berapa. Kalimat sopan ini menggabungkan いま (sekarang), なんじ (pukul berapa), dan ですか.",
+          "exampleJa": "いま なんじですか。",
+          "exampleId": "Sekarang pukul berapa?",
+          "recognition": {
+            "prompt": "Apa makna atau fungsi ungkapan ini?",
+            "answer": "Sekarang pukul berapa?",
+            "distractors": [
+              "Hari apa sekarang?",
+              "Nama kamu siapa?",
+              "Ini apa?"
+            ],
+            "hint": "Reading: いまなんじですか. Ingat konteks: Sekarang pukul berapa?"
+          },
+          "recall": {
+            "prompt": "Tulis dalam hiragana pertanyaan sopan 'Sekarang pukul berapa?'",
+            "answer": "いまなんじですか",
+            "accepted": [
+              "いまなんじですか",
+              "いま なんじですか",
+              "いまなんじですか。",
+              "今何時ですか",
+              "今何時ですか。"
+            ],
+            "hint": "Reading: いまなんじですか (ima nanji desu ka)."
+          }
+        }
+      ]
+    }
+  ]
+}
