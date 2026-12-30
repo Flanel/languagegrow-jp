@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "source": "original-authored",
+  "sets": [
+    {
+      "id": "dialog-intro", "type": "dialog", "title": "Berkenalan di kelas", "context": "Dua pelajar bertemu untuk pertama kali. Gunakan ragam sopan.", "goal": "Memperkenalkan nama dan menanyakan status.",
+      "lines": [
+        {"speaker":"Aki","ja":"はじめまして。あきです。","reading":"Hajimemashite. Aki desu.","id":"Salam kenal. Saya Aki."},
+        {"speaker":"Rina","ja":"りなです。よろしく おねがいします。","reading":"Rina desu. Yoroshiku onegaishimasu.","id":"Saya Rina. Senang berkenalan dengan Anda."},
+        {"speaker":"Aki","ja":"がくせいですか。","reading":"Gakusei desu ka.","id":"Apakah Anda seorang pelajar?"},
+        {"speaker":"Rina","ja":"はい、がくせいです。","reading":"Hai, gakusei desu.","id":"Ya, saya seorang pelajar."}
+      ],
+      "note":"はじめまして dipakai ketika pertama kali bertemu. よろしくお願いします adalah ungkapan sosial yang meminta hubungan baik, bukan terjemahan harfiah satu kata.",
+      "questions":[
+        {"prompt":"Rina berstatus apa?","options":["Pelajar","Guru","Petugas stasiun","Pelanggan"],"correct":0,"explanation":"Rina menjawab はい、がくせいです。 がくせい berarti pelajar atau mahasiswa."},
+        {"prompt":"Lengkapi pertanyaan sopan: がくせいです＿。","options":["の","を","か","で"],"correct":2,"explanation":"Partikel か di akhir です menandai pertanyaan sopan. の menghubungkan nomina, を menandai objek, dan で menandai tempat kegiatan."},
+        {"prompt":"Ungkapan mana yang tepat ketika bertemu Rina untuk pertama kali?","options":["おやすみなさい","はじめまして","いただきます","おかえりなさい"],"correct":1,"explanation":"はじめまして digunakan saat perkenalan pertama. おやすみなさい untuk sebelum tidur, いただきます sebelum makan, dan おかえりなさい untuk menyambut orang pulang."}
+      ]
+    },
+    {
+      "id":"dialog-cafe","type":"dialog","title":"Memesan di kafe","context":"Pelanggan memesan minuman dan makanan kepada pelayan.","goal":"Menyampaikan pesanan dan memahami pertanyaan jumlah.",
+      "lines":[
+        {"speaker":"Pelayan","ja":"いらっしゃいませ。","reading":"Irasshaimase.","id":"Selamat datang."},
+        {"speaker":"Pelanggan","ja":"コーヒーと ケーキを おねがいします。","reading":"Koohii to keeki o onegaishimasu.","id":"Saya minta kopi dan kue."},
+        {"speaker":"Pelayan","ja":"コーヒーは ひとつですか。","reading":"Koohii wa hitotsu desu ka.","id":"Kopinya satu, ya?"},
+        {"speaker":"Pelanggan","ja":"はい、ひとつです。","reading":"Hai, hitotsu desu.","id":"Ya, satu."}
+      ],
+      "note":"と menghubungkan dua nomina. ひとつ adalah pencacah umum untuk satu benda atau pesanan. いらっしゃいませ biasa diucapkan staf, bukan pelanggan.",
+      "questions":[
+        {"prompt":"Apa yang dipesan pelanggan?","options":["Teh dan roti","Kopi dan kue","Kopi saja","Air dan kue"],"correct":1,"explanation":"コーヒー adalah kopi, ケーキ adalah kue, dan と menghubungkan kedua pesanan."},
+        {"prompt":"Berapa banyak kopi yang dipesan?","options":["Tiga","Dua","Empat","Satu"],"correct":3,"explanation":"ひとつ berarti satu. Pelanggan mengonfirmasi dengan はい、ひとつです。"},
+        {"prompt":"Pilih cara meminta air putih dengan sopan.","options":["みずが すきです。","みずですか。","おみずを おねがいします。","みずを のみました。"],"correct":2,"explanation":"Benda + を + お願いします menyatakan permintaan sopan. Pilihan lain berarti suka air, bertanya apakah itu air, atau telah minum air."}
+      ]
+    },
+    {
+      "id":"dialog-station","type":"dialog","title":"Menanyakan lokasi stasiun","context":"Seorang pejalan kaki meminta petunjuk kepada orang lain.","goal":"Memahami kata tanya lokasi dan deiksis tempat.",
+      "lines":[
+        {"speaker":"Pejalan kaki","ja":"すみません。えきは どこですか。","reading":"Sumimasen. Eki wa doko desu ka.","id":"Permisi. Di mana stasiun?"},
+        {"speaker":"Warga","ja":"あそこです。","reading":"Asoko desu.","id":"Di sana."},
+        {"speaker":"Pejalan kaki","ja":"ありがとうございます。","reading":"Arigatou gozaimasu.","id":"Terima kasih."}
+      ],
+      "note":"ここ = di sini; そこ = di situ (dekat lawan bicara); あそこ = di sana (jauh dari keduanya); どこ = di mana.",
+      "questions":[
+        {"prompt":"Tempat apa yang dicari?","options":["Sekolah","Kafe","Stasiun","Hotel"],"correct":2,"explanation":"えき (駅) berarti stasiun. どこ adalah kata tanya lokasi."},
+        {"prompt":"Apa arti あそこ dalam konteks ini?","options":["Di sana, jauh dari kedua orang","Di sini, dekat pembicara","Di situ, dekat lawan bicara","Di mana"],"correct":0,"explanation":"あそこ merujuk lokasi yang relatif jauh dari pembicara dan lawan bicara."},
+        {"prompt":"Bagaimana menarik perhatian orang asing dengan sopan?","options":["じゃあね","すみません","ただいま","おはよう"],"correct":1,"explanation":"すみません dipakai untuk menarik perhatian atau meminta maaf dengan sopan. ただいま diucapkan saat pulang ke rumah."}
+      ]
+    },
+    {
+      "id":"dialog-time","type":"dialog","title":"Menanyakan waktu pertemuan","context":"Dua teman sekelas menyepakati waktu bertemu besok.","goal":"Membedakan kata waktu dan pukul.",
+      "lines":[
+        {"speaker":"Yuki","ja":"あした、なんじに あいますか。","reading":"Ashita, nanji ni aimasu ka.","id":"Besok, kita bertemu pukul berapa?"},
+        {"speaker":"Aki","ja":"さんじに あいましょう。","reading":"Sanji ni aimashou.","id":"Mari bertemu pukul tiga."},
+        {"speaker":"Yuki","ja":"はい、また あした。","reading":"Hai, mata ashita.","id":"Ya, sampai besok."}
+      ],
+      "note":"に menandai waktu tertentu seperti 三時に. Kata waktu relatif seperti 明日 biasanya tidak menggunakan に. 〜ましょう menyatakan ajakan.",
+      "questions":[
+        {"prompt":"Kapan mereka akan bertemu?","options":["Hari ini pukul tiga","Besok pukul dua","Kemarin pukul tiga","Besok pukul tiga"],"correct":3,"explanation":"あした berarti besok, さんじ berarti pukul tiga."},
+        {"prompt":"Isi partikel waktu: さんじ＿あいます。","options":["を","に","の","で"],"correct":1,"explanation":"に menandai waktu tertentu saat suatu tindakan berlangsung."},
+        {"prompt":"Apa fungsi あいましょう?","options":["Ajakan untuk bertemu","Penolakan pertemuan","Pertemuan lampau","Pertanyaan lokasi"],"correct":0,"explanation":"あいます menjadi あいましょう untuk ajakan sopan: mari bertemu."}
+      ]
+    },
+    {
+      "id":"dialog-shop","type":"dialog","title":"Berbelanja di toko","context":"Pelanggan menanyakan harga sebuah buku.","goal":"Memahami kata demonstratif dan pertanyaan harga.",
+      "lines":[
+        {"speaker":"Pelanggan","ja":"すみません。この ほんは いくらですか。","reading":"Sumimasen. Kono hon wa ikura desu ka.","id":"Permisi. Berapa harga buku ini?"},
+        {"speaker":"Petugas","ja":"ごひゃくえんです。","reading":"Gohyaku en desu.","id":"500 yen."},
+        {"speaker":"Pelanggan","ja":"じゃあ、これを おねがいします。","reading":"Jaa, kore o onegaishimasu.","id":"Kalau begitu, saya ambil yang ini."}
+      ],
+      "note":"この harus diikuti benda (この本), sedangkan これ dapat berdiri sendiri. いくら digunakan untuk menanyakan harga.",
+      "questions":[
+        {"prompt":"Berapa harga buku?","options":["50 yen","500 yen","5.000 yen","100 yen"],"correct":1,"explanation":"ごひゃく (五百) berarti lima ratus; えん adalah yen."},
+        {"prompt":"Lengkapi: ＿ほんは いくらですか。","options":["これ","ここ","どこ","この"],"correct":3,"explanation":"この harus diikuti nomina, misalnya このほん. これ berdiri sendiri dan tidak dapat langsung mendahului ほん."},
+        {"prompt":"Apa maksud kalimat terakhir pelanggan?","options":["Ia ingin membeli buku itu","Ia bertanya lokasi toko","Ia menganggap buku terlalu mahal","Ia tidak jadi membeli"],"correct":0,"explanation":"これをお願いします dalam konteks belanja menyampaikan permintaan untuk mengambil atau membeli barang yang ditunjuk."}
+      ]
+    },
+    {
+      "id":"dialog-library","type":"dialog","title":"Belajar di perpustakaan","context":"Dua teman membicarakan rencana belajar hari ini.","goal":"Memahami partikel lokasi dan rekan kegiatan.",
+      "lines":[
+        {"speaker":"Rina","ja":"きょう、どこで べんきょうしますか。","reading":"Kyou, doko de benkyou shimasu ka.","id":"Hari ini, Anda belajar di mana?"},
+        {"speaker":"Aki","ja":"としょかんで べんきょうします。","reading":"Toshokan de benkyou shimasu.","id":"Saya belajar di perpustakaan."},
+        {"speaker":"Rina","ja":"わたしも いきます。","reading":"Watashi mo ikimasu.","id":"Saya juga akan pergi."}
+      ],
+      "note":"で menandai lokasi berlangsungnya kegiatan, sedangkan も menambahkan arti 'juga'.",
+      "questions":[
+        {"prompt":"Di mana Aki akan belajar?","options":["Rumah","Stasiun","Perpustakaan","Kafe"],"correct":2,"explanation":"としょかん (図書館) berarti perpustakaan. で menunjukkan lokasi kegiatan."},
+        {"prompt":"Lengkapi: としょかん＿べんきょうします。","options":["で","を","の","か"],"correct":0,"explanation":"で menandai tempat suatu kegiatan dilakukan. を menandai objek verba, bukan lokasi belajar."},
+        {"prompt":"Apa yang dinyatakan Rina pada akhir percakapan?","options":["Tidak akan pergi","Sudah pergi kemarin","Tidak suka perpustakaan","Ia juga akan pergi"],"correct":3,"explanation":"も berarti juga dan いきます adalah bentuk sopan nonlampau dari 行く."}
+      ]
+    },
+    {
+      "id":"dialog-home","type":"dialog","title":"Apa yang ada di kamar?","context":"Seorang teman menanyakan benda dan hewan yang ada di kamar.","goal":"Membedakan あります dan います.",
+      "lines":[
+        {"speaker":"Aki","ja":"へやに なにが ありますか。","reading":"Heya ni nani ga arimasu ka.","id":"Benda apa yang ada di kamar?"},
+        {"speaker":"Yuki","ja":"つくえと いすが あります。","reading":"Tsukue to isu ga arimasu.","id":"Ada meja dan kursi."},
+        {"speaker":"Aki","ja":"ねこも いますか。","reading":"Neko mo imasu ka.","id":"Apakah ada kucing juga?"},
+        {"speaker":"Yuki","ja":"はい、います。","reading":"Hai, imasu.","id":"Ya, ada."}
+      ],
+      "note":"あります digunakan untuk benda dan tumbuhan; います untuk manusia dan hewan. に menandai tempat keberadaan.",
+      "questions":[
+        {"prompt":"Benda apa yang terdapat di kamar?","options":["Meja dan kursi","Buku dan tas","Meja dan buku","Kursi dan telepon"],"correct":0,"explanation":"つくえ berarti meja, いす berarti kursi."},
+        {"prompt":"Pilih kalimat yang secara umum tepat untuk menyatakan keberadaan kucing.","options":["ねこを あります。","ねこが あります。","ねこが います。","ねこに います。"],"correct":2,"explanation":"Hewan menggunakan います. Partikel が menandai subjek yang keberadaannya dinyatakan."},
+        {"prompt":"Partikel apa yang menandai lokasi keberadaan dalam へやに?","options":["を","に","が","と"],"correct":1,"explanation":"に menandai tempat keberadaan dalam konstruksi X に Y が あります／います。"}
+      ]
+    },
+    {
+      "id":"dialog-weekend","type":"dialog","title":"Bercerita tentang akhir pekan","context":"Aki menceritakan kegiatan yang dilakukan kemarin.","goal":"Membedakan bentuk lampau dan negatif sopan.",
+      "lines":[
+        {"speaker":"Rina","ja":"きのう、なにを しましたか。","reading":"Kinou, nani o shimashita ka.","id":"Kemarin, Anda melakukan apa?"},
+        {"speaker":"Aki","ja":"うちで ほんを よみました。","reading":"Uchi de hon o yomimashita.","id":"Saya membaca buku di rumah."},
+        {"speaker":"Rina","ja":"えいがを みましたか。","reading":"Eiga o mimashita ka.","id":"Apakah Anda menonton film?"},
+        {"speaker":"Aki","ja":"いいえ、みませんでした。","reading":"Iie, mimasen deshita.","id":"Tidak, saya tidak menonton."}
+      ],
+      "note":"〜ました menyatakan tindakan lampau positif. 〜ませんでした adalah tindakan lampau negatif dalam ragam sopan.",
+      "questions":[
+        {"prompt":"Apa yang dilakukan Aki kemarin?","options":["Menonton film","Membaca buku","Pergi ke stasiun","Belajar di perpustakaan"],"correct":1,"explanation":"ほんを よみました berarti telah membaca buku."},
+        {"prompt":"Apakah Aki menonton film?","options":["Ya, pada pagi hari","Ya, bersama Rina","Tidak diketahui","Tidak"],"correct":3,"explanation":"いいえ menandai penolakan, dan みませんでした adalah negatif lampau."},
+        {"prompt":"Pilih bentuk lampau sopan positif dari のみます.","options":["のみません","のみます","のみました","のみませんでした"],"correct":2,"explanation":"Ubah akhiran ます menjadi ました untuk tindakan lampau positif; ません adalah negatif nonlampau."}
+      ]
+    },
+    {
+      "id":"reading-schedule","type":"reading","title":"Jadwal belajar Aki","context":"Baca teks singkat, lalu jawab berdasarkan informasi yang tertulis.","goal":"Menemukan informasi waktu dan kegiatan.",
+      "lines":[{"speaker":"Teks","ja":"わたしは あきです。まいあさ、しちじに おきます。はちじに がっこうに いきます。きょうは としょかんで べんきょうします。","reading":"Watashi wa Aki desu. Maiasa, shichiji ni okimasu. Hachiji ni gakkou ni ikimasu. Kyou wa toshokan de benkyou shimasu.","id":"Saya Aki. Setiap pagi saya bangun pukul tujuh. Pukul delapan saya pergi ke sekolah. Hari ini saya belajar di perpustakaan."}],
+      "note":"まいあさ = setiap pagi; おきます = bangun; しちじ = pukul tujuh; はちじ = pukul delapan.",
+      "questions":[
+        {"prompt":"Pukul berapa Aki bangun?","options":["06.00","07.00","08.00","09.00"],"correct":1,"explanation":"しちじに おきます menyatakan bangun pukul tujuh."},
+        {"prompt":"Di mana Aki belajar hari ini?","options":["Rumah","Sekolah","Kafe","Perpustakaan"],"correct":3,"explanation":"きょうは としょかんで べんきょうします secara khusus menyebut belajar di perpustakaan."}
+      ]
+    },
+    {
+      "id":"reading-note","type":"reading","title":"Catatan di atas meja","context":"Baca catatan tentang sebuah kamar.","goal":"Mengenali lokasi, kepemilikan, dan benda.",
+      "lines":[{"speaker":"Teks","ja":"これは わたしの へやです。つくえの うえに ほんが あります。いすの したに ねこが います。","reading":"Kore wa watashi no heya desu. Tsukue no ue ni hon ga arimasu. Isu no shita ni neko ga imasu.","id":"Ini kamar saya. Ada buku di atas meja. Ada kucing di bawah kursi."}],
+      "note":"うえ = atas; した = bawah; pola A の B menghubungkan posisi relatif atau kepemilikan.",
+      "questions":[
+        {"prompt":"Di mana buku berada?","options":["Di bawah meja","Di atas kursi","Di atas meja","Di bawah kursi"],"correct":2,"explanation":"つくえの うえに berarti di atas meja."},
+        {"prompt":"Di mana kucing berada?","options":["Di bawah kursi","Di atas meja","Di depan kamar","Di atas kursi"],"correct":0,"explanation":"いすの したに ねこが います menyatakan kucing berada di bawah kursi."}
+      ]
+    },
+    {
+      "id":"reading-menu","type":"reading","title":"Rencana makan siang","context":"Baca pesan tentang rencana makan siang.","goal":"Mengidentifikasi kesukaan dan negasi.",
+      "lines":[{"speaker":"Teks","ja":"きょう、りなさんと カフェに いきます。わたしは コーヒーが すきです。りなさんは コーヒーを のみません。おちゃを のみます。","reading":"Kyou, Rina-san to kafe ni ikimasu. Watashi wa koohii ga suki desu. Rina-san wa koohii o nomimasen. Ocha o nomimasu.","id":"Hari ini saya pergi ke kafe bersama Rina. Saya suka kopi. Rina tidak minum kopi. Ia minum teh."}],
+      "note":"すきです menyatakan kesukaan. のみません menyatakan tidak minum dalam bentuk sopan nonlampau.",
+      "questions":[
+        {"prompt":"Siapa yang suka kopi berdasarkan teks?","options":["Rina","Penulis pesan","Keduanya","Tidak disebutkan"],"correct":1,"explanation":"わたしは コーヒーが すきです menyatakan penulis pesan menyukai kopi."},
+        {"prompt":"Apa yang diminum Rina?","options":["Air","Kopi","Teh","Susu"],"correct":2,"explanation":"おちゃを のみます berarti minum teh. Kalimat sebelumnya menyatakan Rina tidak minum kopi."}
+      ]
+    },
+    {
+      "id":"grammar-particles","type":"grammar","title":"Memilih partikel yang tepat","context":"Lengkapi kalimat sesuai petunjuk bahasa Indonesia.","goal":"Membedakan fungsi は、が、を、に、で、の、も.",
+      "lines":[],
+      "note":"Perhatikan fungsi unsur sebelum partikel: topik, subjek, objek, lokasi kegiatan, lokasi keberadaan, kepemilikan, atau penambahan.",
+      "questions":[
+        {"prompt":"わたし＿がくせいです。 (Saya seorang pelajar; topik: saya.)","options":["を","で","は","の"],"correct":2,"explanation":"は menandai topik; dalam pola A は B です, A merupakan topik yang dijelaskan."},
+        {"prompt":"パン＿たべます。 (Makan roti.)","options":["を","に","で","と"],"correct":0,"explanation":"を menandai objek langsung pada verba 食べます."},
+        {"prompt":"カフェ＿コーヒーを のみます。 (Minum kopi di kafe.)","options":["の","か","が","で"],"correct":3,"explanation":"で menunjukkan lokasi kegiatan minum kopi."},
+        {"prompt":"へや＿いすが あります。 (Ada kursi di kamar.)","options":["を","に","は","の"],"correct":1,"explanation":"に menandai lokasi keberadaan benda; あります digunakan untuk kursi."},
+        {"prompt":"これは わたし＿ほんです。 (Ini buku saya.)","options":["が","と","の","に"],"correct":2,"explanation":"の menghubungkan pemilik わたし dan benda ほん."},
+        {"prompt":"わたし＿がくせいです。 (Saya juga seorang pelajar.)","options":["も","を","で","か"],"correct":0,"explanation":"も memberi makna 'juga' sebagai pengganti partikel は dalam pola ini."}
+      ]
+    },
+    {
+      "id":"grammar-verbs","type":"grammar","title":"Bentuk verba sopan","context":"Pilih akhiran verba yang paling sesuai dengan waktu dan makna kalimat.","goal":"Membedakan afirmatif dan negatif dalam bentuk lampau serta nonlampau.",
+      "lines":[],
+      "note":"ます = afirmatif nonlampau; ません = negatif nonlampau; ました = afirmatif lampau; ませんでした = negatif lampau.",
+      "questions":[
+        {"prompt":"きのう、すしを たべ＿。 (Kemarin saya makan sushi.)","options":["ません","ました","ます","ませんでした"],"correct":1,"explanation":"きのう menunjukkan masa lampau dan maknanya afirmatif, sehingga gunakan ました."},
+        {"prompt":"あした、がっこうに いき＿。 (Besok saya tidak pergi ke sekolah.)","options":["ました","ませんでした","ません","ます"],"correct":2,"explanation":"あした menunjukkan masa depan. Untuk negatif nonlampau, gunakan ません."},
+        {"prompt":"きのう、コーヒーを のみ＿。 (Kemarin saya tidak minum kopi.)","options":["ませんでした","ます","ました","ません"],"correct":0,"explanation":"Negatif sopan lampau adalah ませんでした."},
+        {"prompt":"まいにち、ほんを よみ＿。 (Saya membaca buku setiap hari.)","options":["ませんでした","ました","ません","ます"],"correct":3,"explanation":"まいにち berarti setiap hari. Kebiasaan positif biasanya memakai bentuk nonlampau ます."}
+      ]
+    }
+  ]
+}

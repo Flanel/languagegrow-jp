@@ -21,3 +21,11 @@
 - Hosted database: Security Advisor and Health Advisor zero findings. Under simulated authenticated role, get RPC returned empty state/revision 0 and invalid commit was safely rejected. Actual login, canonical cloud write and multi-device round-trip blocked until a learner Auth account exists.
 - Hardened sync import: persist request before import, retry on failure; retain local data, protect against revision conflict; manual refresh on device switch; sign-out errors visible. Requires live authenticated acceptance.
 - Legacy GitHub Pages home is a migration bridge with local JSON export; legacy recovery remains accessible. No learner data is deleted; origin storage remains separate. Vercel domain is the sole production URL.
+
+
+## Upgrade kualitas belajar — 30 Dec 2026
+- 20 unit, 142 item, 284 soal dasar (2 per item), 40 soal kontekstual dalam 13 modul. Materi ditulis secara orisinal dan bukan soal resmi JLPT.
+- Pemeriksaan kompatibilitas membandingkan semua 81 ID dan kunci jawaban lama; semuanya dipertahankan, termasuk alternatif jawaban sebelumnya. Tidak ada perubahan schema PostgreSQL, FSRS, format progres, atau kredensial.
+- 16/16 automated tests lulus, termasuk validasi jumlah aksara dasar, kunci, pilihan unik, pembahasan, dan struktur modul baru. Build produksi berhasil; font lokal subset diverifikasi mencakup seluruh aksara Jepang yang ada di konten saat ini. Warning ukuran chunk masih ada (sekitar 172 KB gzip).
+- Hasil praktik kontekstual bersifat sesi, terpisah dari penilaian mandiri FSRS. Latihan peran bukan chatbot dan tidak menilai pelafalan.
+- Smoke test browser diperbarui untuk navigasi, pembahasan, latihan peran, dan hasil; perlu verifikasi browser produksi setelah deploy.

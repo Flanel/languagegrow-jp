@@ -12,9 +12,11 @@ GitHub Pages lama (https://flanel.github.io/languagegrow-jp/) menjadi halaman pe
 
 ## Teknologi dan isi
 React + Vite, static PWA Vercel Hobby, Supabase Free PostgreSQL/Auth, pinned FSRS-6 via ts-fsrs, no cloud AI or paid APIs.
-- 12 unit, 81 item, 162 variasi latihan pengenalan dan recall (fondasi menuju N5, bukan N5–N2 lengkap).
+- 20 unit, 142 item, 284 soal kartu (pengenalan dan jawaban tertulis), termasuk 46 hiragana dan 46 katakana dasar. 13 modul praktik dengan 40 soal kontekstual: 8 dialog, 3 bacaan, 2 modul tata bahasa. Materi orisinal fondasi menuju N5, bukan N5–N2 lengkap.
 - Jadwal review, checkpoint, progress, kana keyboard, tema dark/light, ekspor JSON.
-- Audio opsional via suara Jepang lokal browser; bukan listening formal.
+- Praktik kontekstual: pilihan ganda, panduan/terjemahan, latihan peran dengan respons tersembunyi, dan pembahasan per soal. Skor praktik hanya selama sesi dan tidak mengubah FSRS.
+- Font Open Sans dan subset Noto Sans CJK JP dilayani lokal dan dicache bersama aplikasi; lisensi di public/fonts/.
+- Audio opsional via suara Jepang lokal browser; bukan listening formal atau penilaian pelafalan.
 - Database: lima tabel dengan RLS, CAS revision, idempotency, dan RPC authenticated. Tidak ada secret key di frontend.
 
 ## Developer — bukan syarat belajar
